@@ -1,15 +1,15 @@
 # 🆕 What's new
 
-### 📱 Monitors & Widgets beta 2.0.387 · 29 November 2026
+### 📱 Monitors & Widgets beta 2.0.387 · 30 November 2026
 > [⬇️ Download](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/releases/download/monitor-2.0-beta/Monitors.and.Widgets.beta.2.0.387.rmskin) · Installing it over an earlier beta keeps your settings.
 
-- **🎛️ The Menu takes your look's colours:** the tabs, switches and chosen options follow the look you pick, everywhere. The Menu's separate colour sets (Menu look) are gone, and the Classic Menu is redrawn, calmer.
-- **🗺️ Cards shows your dashboard** (Classic): the Cards page draws the dashboard you are editing. Click a card to change its settings.
-- **🌫️ A tint on Looks** (Classic): Its own, Solid, Clear, Light, Medium or Strong, for how see-through the cards are. Turn on **Use the tint** and the backdrop gets the same strength, so your wallpaper shows through it too.
-- **🎵 Long song titles:** Still, Once or Always (**Menu → Cards → Now Playing**). Once, the default, slides as a song starts and then stops, so nothing runs at rest.
-- **🖼️ Line-art banners** fill their cards.
-- **🔒 Safer:** a song's title or a web page's name can no longer run as skin code, and the plugins are hardened.
-- **🔧 Fixes:** the Menu is a plain window now (it goes to every screen edge, stays where you put it and never snaps), every card on the Cards map shows its name in full (the Dock's too), and a switch takes a new look's colour at once.
+- **🎵 Song titles that scroll:** a title or artist too long for the Now Playing card glides across and loops without a seam, fading at the edges instead of ending in "...". Pick **Once**, **Always** or **Still** (**Menu → Cards → Now Playing → Long song titles**). Once, the default, slides when a song starts and when you point at it, then rests, so it costs nothing while you work. Titles show exactly as typed, brackets and all.
+- **🎛️ A new Classic Menu:** rebuilt from the ground up. A clean header with the tabs in the middle, pages without boxes inside boxes, new switches, and smooth motion on every move.
+- **🗺️ Edit your dashboard on a map** (Classic): the Cards page draws your dashboard as it sits on your screen. Click any card to open its settings: the clock, the gauges, the graphics card, Now Playing, network, storage, sound and more.
+- **🌫️ Tint the cards** (Classic): Solid, Clear, Light, Medium or Strong, on top of any look. Turn on **Use the tint** and the backdrop matches, so your wallpaper shows through.
+- **🖼️ Bigger line-art banners:** the nine line-art sets drop their frames and fill their cards.
+- **🪟 Put the Menu anywhere:** drag it to any spot on any screen. It stops at the edges and never snaps.
+- **🔒 Safer:** song titles, web page names, and note and app names can no longer run as skin commands, and the plugins are hardened.
 
 
 ### 📱 Monitors & Widgets beta 2.0.372.7 · 25 November 2026

@@ -10,7 +10,7 @@ A dashboard for your desktop, made for Rainmeter: a clock, your photo, GIF or vi
 
 ## What's new in 2.0
 
-**Updated 29 November (beta 2.0.387):** the Menu takes your look's colours everywhere (Menu look is gone), the Cards page shows your dashboard (click a card to change its settings), a tint on Looks with **Use the tint** for the backdrop, calmer song titles (**Cards → Now Playing → Long song titles**), and the Menu is a plain window: it goes to every screen edge and stays where you put it.
+**Updated 30 November (beta 2.0.387):** long song titles scroll (**Cards → Now Playing → Long song titles**: Once, Always or Still), a rebuilt Classic Menu, the Cards page shows your dashboard (click a card to change its settings), a tint on Looks with **Use the tint** for the backdrop, bigger line-art banners, and a Menu you can put anywhere on the screen.
 
 **25 November (beta 2.0.372.7):** HWiNFO as a choice next to MSI Afterburner (**Menu → System → Readings → Read from**), any number of screens (**Size and place → Screen** counts them left to right), sharp at every Windows scale, and a faster Menu.
 

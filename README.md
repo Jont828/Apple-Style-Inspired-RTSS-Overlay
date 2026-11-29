@@ -40,7 +40,6 @@ Hey! 👋  I designed and made Clean, Apple-style performance stats for PC: over
 - **🗺️ Edit your dashboard on a map** (Classic): the Cards page draws your dashboard as it sits on your screen. Click any card to open its settings: the clock, the gauges, the graphics card, Now Playing, network, storage, sound and more.
 - **🌫️ Tint the cards** (Classic): Solid, Clear, Light, Medium or Strong, on top of any look. Turn on **Use the tint** and the backdrop matches, so your wallpaper shows through.
 - **🖼️ Bigger line-art banners:** the nine line-art sets drop their frames and fill their cards.
-- **🪟 Put the Menu anywhere:** drag it to any spot on any screen. It stops at the edges and never snaps.
 - **🔒 Safer:** song titles, web page names, and note and app names can no longer run as skin commands, and the plugins are hardened.
 
 ### <img src="previews/brand/monitors-icon.png" width="36" align="absmiddle" alt="Monitors & Widgets icon"> Monitors & Widgets beta 2.0.372.7 · 25 November 2026

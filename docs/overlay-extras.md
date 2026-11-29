@@ -1,11 +1,11 @@
-# 🧰 Optional extras for the overlays
+# Optional extras for the overlays
 
 
 Click the ones you need to open them:
 
 <a id="smooth"></a>
 <details>
-<summary><h3>🧈 Keep it smooth (no stutter)</h3></summary>
+<summary><h3>Keep it smooth (no stutter)</h3></summary>
 
 The overlay itself is light: it redraws every **500 ms** (the RTSS refresh period from [step 4](overlay-setup.md#rtss-setup)). Stutter usually comes from monitoring apps reading sensors too often, so:
 
@@ -23,7 +23,7 @@ Want the lightest setup? Use **🟢 Essential**: no HWiNFO at all.
 
 <a id="hotkey"></a>
 <details>
-<summary><h3>⌨️ Show / hide the overlay with a hotkey</h3></summary>
+<summary><h3>Show / hide the overlay with a hotkey</h3></summary>
 
 Pick **one** of the two ways. Both do the same thing.
 
@@ -57,7 +57,7 @@ Now press that key in game to show or hide the overlay. Handy for screenshots an
 
 <a id="two-gpus"></a>
 <details>
-<summary><h3>🖥️ CPU with integrated graphics, or two GPUs?</h3></summary>
+<summary><h3>CPU with integrated graphics, or two GPUs?</h3></summary>
 
 **If GPU load, temperature or power show 0 or look wrong, the overlay is probably reading your integrated graphics.**
 
@@ -83,7 +83,7 @@ Tip: watch the **Value** column in Data sources. Once it's right, GPU usage jump
 
 <a id="move-an-overlay"></a>
 <details>
-<summary><h3>📍 Move it anywhere you like</h3></summary>
+<summary><h3>Move it anywhere you like</h3></summary>
 
 1. Open the overlay in the **Overlay editor**.
 2. ### Turn off "Snap to grid" first! ⚠️
@@ -99,7 +99,7 @@ Everything stays lined up, and it remembers the new spot. (RTSS's own position b
 </details>
 
 <details>
-<summary><h3>📦 Only want one overlay?</h3></summary>
+<summary><h3>Only want one overlay?</h3></summary>
 
 Download this repo (**Code → Download ZIP**), then open `overlays/` → the version → the overlay → the theme (`dark`, `white`, `smoke` or `float`) → your resolution, e.g. `overlays/essential/sleek-meters/smoke/2560x1440`. Copy the `.ovl` and its `_atlas.png` into the Overlays folder.
 

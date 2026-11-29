@@ -2,9 +2,7 @@
 
 <p align="center"><sub><b>HuffDee</b> is how you say HFDE: my real name, reordered until it turned into this nickname.</sub></p>
 
-<p align="center">⭐ <b>Thank you for 100 stars!</b> Every one of them keeps me making these. 💜</p>
-
-Hey! 👋  I designed and made Clean, Apple-style performance stats for PC: overlays for **RivaTuner Statistics Server (RTSS)** that show while you play, and **Monitors & Widgets** for your second screen, case screen or desktop. Free, for screens from 1080p up to 7680×2160, gaming laptops, TVs and case screens.
+Hey! I designed and made clean, Apple-style performance stats for PC: overlays for **RivaTuner Statistics Server (RTSS)** that show while you play, and **Monitors & Widgets** for your second screen, case screen or desktop. Free, for screens from 1080p up to 7680×2160, gaming laptops, TVs and case screens.
 
 <p align="center">
 <picture>
@@ -21,97 +19,33 @@ Hey! 👋  I designed and made Clean, Apple-style performance stats for PC: over
 
 <p align="center"><sub>Click the one you want.</sub></p>
 
-## 📣 Announcement
-
-- **🆕 Monitors & Widgets 2.0 beta is out:** new dashboards, 62 looks, Themes and a new Menu. [See it and download it](#mw2). It installs beside **1.7.1**, which stays the stable version. **Updated 30 November (beta 2.0.387):** song titles that scroll, a rebuilt Classic Menu, a map of your dashboard to edit the cards on, tinted cards and bigger line-art banners. See [What's new](#whats-new).
-- **Overlays 2.0 is here:** a new **Smoke** theme replaces Clear, new **TV** and **laptop** designs, VRAM temperature on most Essential overlays, and every overlay polished. See [What's new](#whats-new).
-- **Monitors & Widgets 1.7.1 is out:** a cleaner Menu, real RAM and VRAM sizes, a date option and tidier layouts. See [What's new](#whats-new).
-- **I'll still reply to every issue and problem.** Open an [issue](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/issues) with a screenshot and your resolution.
-- See the [roadmap](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/discussions/12) for what I'm working on.
+<p align="center"><a href="#whats-new"><b>What's new</b></a> · <a href="CHANGELOG.md"><b>Changelog</b></a> · <a href="https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/discussions/12"><b>Roadmap</b></a> · <a href="#questions"><b>Questions</b></a></p>
 
 <a id="whats-new"></a>
-## 🆕 What's new
+## What's new
 
 ### <img src="previews/brand/monitors-icon.png" width="36" align="absmiddle" alt="Monitors & Widgets icon"> Monitors & Widgets beta 2.0.387 · 30 November 2026
-> [⬇️ Download](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/releases/download/monitor-2.0-beta/Monitors.and.Widgets.beta.2.0.387.rmskin) · [See it and set it up](#mw2). Installing it over an earlier beta keeps your settings.
 
-- **🎵 Song titles that scroll:** a title or artist too long for the Now Playing card glides across and loops without a seam, fading at the edges instead of ending in "...". Pick **Once**, **Always** or **Still** (**Menu → Cards → Now Playing → Long song titles**). Once, the default, slides when a song starts and when you point at it, then rests, so it costs nothing while you work. Titles show exactly as typed, brackets and all.
-- **🎛️ A new Classic Menu:** rebuilt from the ground up. A clean header with the tabs in the middle, pages without boxes inside boxes, new switches, and smooth motion on every move.
-- **🗺️ Edit your dashboard on a map** (Classic): the Cards page draws your dashboard as it sits on your screen. Click any card to open its settings: the clock, the gauges, the graphics card, Now Playing, network, storage, sound and more.
-- **🌫️ Tint the cards** (Classic): Solid, Clear, Light, Medium or Strong, on top of any look. Turn on **Use the tint** and the backdrop matches, so your wallpaper shows through.
-- **🖼️ Bigger line-art banners:** the nine line-art sets drop their frames and fill their cards.
-- **🔒 Safer:** song titles, web page names, and note and app names can no longer run as skin commands, and the plugins are hardened.
+[Download](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/releases/download/monitor-2.0-beta/Monitors.and.Widgets.beta.2.0.387.rmskin) · [See it and set it up](#mw2) · Installing it over an earlier beta keeps your settings.
 
-### <img src="previews/brand/monitors-icon.png" width="36" align="absmiddle" alt="Monitors & Widgets icon"> Monitors & Widgets beta 2.0.372.7 · 25 November 2026
-> [⬇️ Download](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/releases/download/monitor-2.0-beta/Monitors.and.Widgets.beta.2.0.387.rmskin) · [See it and set it up](#mw2). Installing it over the first beta keeps your settings.
-
-- **🌡️ HWiNFO or MSI Afterburner:** pick where the readings come from in **Menu → System → Readings → Read from**. With HWiNFO, the frame rate comes from HWiNFO itself (its PresentMon), so RTSS isn't needed. HWiNFO support is new: tell me how it works on your PC.
-- **🖥️ Any number of screens:** **Size and place → Screen** is now **−** / **+** and counts your switched-on screens left to right ("1 of 2"), so a second screen on another graphics output is found too.
-- **🔍 Sharp at every Windows scale** (125, 150, 175 %): no lines of wallpaper between the cards; the glass, borders and Theme art are crisp; the Photo card's pictures and GIFs fill their space. Rainmeter's own zoom no longer pulls the cards apart.
-- **⚡ A faster Menu:** the Console Menu no longer makes 314 hidden windows each time it opens (15 now), and a look change works out the Menu's colours without loading anything extra.
-- **🔧 Fixes:** the Mixer panel opens lighter, a Dock or Band no longer moves a pixel when it loads again, and the plugins are steadier.
-- **🖥️ 55 dashboards and widgets**: 21 new ones for 32:9, 21:9, 16:9 and portrait screens, and every 1.7.1 screen redone.
-- **🎨 62 looks in one click**, 51 accents, plus your own colours.
-- **🖼️ Hand-made Themes** with their own art, fonts and ornaments.
-- **🧭 A new Menu in two styles**, Console and Classic, plus four more in Beta: Tile wall, Showroom, Ambient and the Wheel. Everything is set by clicking, no files to edit.
-- **📐 One Scale slider**, 1 to 300 %, for every dashboard.
-- **✨ Motion** made in Blender.
-- **🎬 Photos, GIFs and videos** right on the dashboard.
+- **Song titles scroll.** A title or artist too long for the Now Playing card glides across and loops without a seam, fading at the edges instead of ending in "...". Pick **Once**, **Always** or **Still** in **Menu → Cards → Now Playing → Long song titles**. Once, the default, slides when a song starts and when you point at it, then rests, so it costs nothing while you work. Titles show exactly as typed, brackets and all.
+- **A new Classic Menu,** rebuilt from the ground up: a clean header with the tabs in the middle, pages without boxes inside boxes, new switches, and smooth motion on every move.
+- **Your dashboard as a map** (Classic). The Cards page draws your dashboard as it sits on your screen. Click any card to open its settings: the clock, the gauges, the graphics card, Now Playing, network, storage, sound and more.
+- **Tinted cards** (Classic). Solid, Clear, Light, Medium or Strong, on top of any look. Turn on **Use the tint** and the backdrop matches, so your wallpaper shows through.
+- **Bigger line-art banners.** The nine line-art sets drop their frames and fill their cards.
 
 <p align="center"><img src="previews/beta/menu.gif" width="480" alt="2.0 beta: the new Menu and its animations, recorded"><br><sub>The new Menu and its animations, recorded on a real PC.</sub></p>
 
-### <img src="previews/brand/icon.png" width="26" align="absmiddle" alt="Ring Pill Overlays icon"> Overlays 2.0 · October 2026
-- **🌫️ New theme: Smoke** (replaces Clear). The old Clear panel let too much of the game show through: the text wasn't sharp and the busy picture behind it was distracting while playing. Smoke is a tinted-glass panel, lighter at the top and darker at the bottom, with a thin soft edge. You can still tell the game is behind it, but the numbers stay crisp on any scene. [See the difference](#themes).
-- **📺 New TV designs:** **TV Pill**, **TV Line**, **TV Box** and **TV Side**, made and tested on 55" and 65" 4K TVs from the couch. 4K and 1080p packs.
-- **💻 New laptop designs:** **Notch**, **Minibar**, **Island**, **Island Time** (with a clock) and **Card**, in their own laptop packs for 1920×1080, 1920×1200, 2560×1440, 2560×1600 and 2880×1800. Laptop temperature colours are tuned for laptops (CPU 90° / 95°, GPU 85° / 92°).
-- **🌡️ VRAM temperature** is now on Essential's Sleek Compact, Sleek Meters, Sleek Meters Universal, Sleek Rings, Sleek Side and Performance. No HWiNFO needed.
-- **✨ Every overlay polished:** thinner rounded rings, better spacing and alignment, easier-to-read grey labels, smooth panel edges, and graphs that are a line on a soft background (a plain line on White).
-- **🔌 Fewer things to set up:** the temperatures, usage, power, clocks, RAM and VRAM now come from **RTSS itself**. MSI Afterburner is only used for **FPS, 1% low and 0.1% low**, and Volt only uses HWiNFO for the **12V cable**.
-- **🧹 Simpler line-up:** the Power / Thermal limit text is gone, and so are Volt Sleek, the Volt "no 12V" versions and the old Island Bar (replaced by the new laptop designs). Had them? See [switching from older versions](#old-names).
-
-<details>
-<summary><b>👀 Old (1.5) vs new (2.0)</b> (click to open)</summary>
-
-<p align="center"><img src="previews/old_vs_new.png" alt="Old 1.5 overlays next to the new 2.0 versions"></p>
-
-Thinner rings, numbers centred in the rings, VRAM temperature added, cleaner spacing, and the Power / Thermal limit text removed.
-
-</details>
-
-### <img src="previews/brand/monitors-icon.png" width="36" align="absmiddle" alt="Monitors & Widgets icon"> Monitors & Widgets 1.7.1 · October 2026
-- **🧭 A cleaner Menu**, grouped into Look, This layout and Readings. Size now goes from **1% to 300%**, with a **Reset** button back to 100%. [See it](#monitor-options)
-- **🖱️ Click a layout to switch:** while the Menu is open, click any layout and **This layout** (screen and size) changes that one. No need to reopen the Menu for each skin.
-- **📊 Memory bars:** one **Off / On** switch shows RAM and VRAM out of your PC's **real** sizes, so a 12 GB or 24 GB card shows right. It replaces the fixed 8 / 16 / 32 GB choices.
-- **📅 Date:** pick **21 October**, **October 21** or **10/21/2026**.
-- **🔧 Fixed:** the desktop widgets could show the wrong total video memory (often 8 GB), and the Menu didn't change their RAM and VRAM bars.
-- **✨ Tidier layouts:** case screens use their space better, bar screens show the FPS stats on one line, the repeated **Core clock** is gone from the second-monitor layouts, and **Horizontal 2** now shows RAM.
-- **🖐️ Every skin can be dragged**, and installing over 1.7 keeps your settings.
-- 🔜 **2.0 is in testing.** See the [roadmap](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/discussions/12).
-
-<details>
-<summary><b>Older updates</b> (click to open)</summary>
-
-- **📱 Monitors & Widgets 1.7:** the **Smoke** and **Tint** themes, **16x9 Compact** and **Portrait Compact** layouts with network, everything in one **Menu**, and clearer folder names.
-- **📱 Monitors & Widgets 1.6:** no empty border around the cards, new 12-hour / 24-hour **Clock** option, works on Rainmeter 4.5 and 5.
-- **⚙️ Settings panel for Monitors & Widgets 1.5** (now called the **Menu**: right-click a skin → **Menu…**).
-- **🔧 Fixed:** 4K 1.5x / 2x overlays show their rings, meters and panel correctly.
-- **🏷️ New names (1.5):** the MSI Edition became **🟢 Essential**, the original overlays became **⚡ Volt**, and Apple Style Monitor became **📱 Monitors & Widgets**.
-- **📱 Monitors & Widgets 1.4 (Rainmeter):** dashboards for a second monitor, HYTE Y70, Lian Li screens, Corsair Xeneon Edge and the desktop.
-- **🔍 Bigger 4K versions:** every overlay also comes at **1.5×** and **2×** size for 4K.
-- **🖥️ 7680x2160**, **3840x1600** and **5120x2160** resolutions, the **Float** theme, and step-by-step picture guides.
-
-</details>
-
-Thanks to everyone on Reddit who asked for these!
+Older updates are in the [changelog](CHANGELOG.md).
 
 ---
 
 <a id="overlays"></a>
 # <img src="previews/brand/icon.png" width="40" align="absmiddle" alt="Ring Pill Overlays icon"> Ring Pill Overlays
 
-## 🎮 In game
+## In game
 
-<p align="center"><img src="previews/ingame/volt_sleek_compact_smoke.png" alt="Volt Sleek Compact, Smoke theme, in game on a bright scene"><br><sub><b>⚡ Volt Sleek Compact</b> · 🆕 Smoke theme · Cyberpunk 2077 · 5120×1440</sub></p>
+<p align="center"><img src="previews/ingame/volt_sleek_compact_smoke.png" alt="Volt Sleek Compact, Smoke theme, in game on a bright scene"><br><sub><b>⚡ Volt Sleek Compact</b> · Smoke theme · Cyberpunk 2077 · 5120×1440</sub></p>
 
 <details>
 <summary><b>More in-game shots</b> (click to open)</summary>
@@ -122,37 +56,37 @@ Thanks to everyone on Reddit who asked for these!
 
 </details>
 
-<p align="center">📸 <b>Show us yours!</b> Share a screenshot or photo of your setup in <a href="https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/discussions/10">Show and tell</a>.<br>If you like them, a ⭐ on GitHub or sharing them with a friend means a lot!</p>
+<p align="center"><b>Show us yours!</b> Share a screenshot or photo of your setup in <a href="https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/discussions/10">Show and tell</a>.<br>If you like them, a star on GitHub or sharing them with a friend means a lot!</p>
 
 > Previews below are made with sample numbers. Real colours and spacing can differ slightly in game.
 
 <a id="pick-yours"></a>
-## 👉 Pick yours
+## Pick yours
 
-Click a picture to **👀 see it**. Every card also has a **⬇️ Download** link that takes you straight to the files.
+Click a picture to **see it**. Every card also has a **Download** link that takes you straight to the files.
 
 <table>
 <tr>
-<td width="50%" align="center"><a href="#essential"><img src="previews/cards/essential.png" alt="Essential"></a><br><a href="#essential">👀 Preview</a> · <a href="#download">⬇️ Download</a></td>
-<td width="50%" align="center"><a href="#volt"><img src="previews/cards/volt.png" alt="Volt"></a><br><a href="#volt">👀 Preview</a> · <a href="#download">⬇️ Download</a></td>
+<td width="50%" align="center"><a href="#essential"><img src="previews/cards/essential.png" alt="Essential"></a><br><a href="#essential">Preview</a> · <a href="#download">Download</a></td>
+<td width="50%" align="center"><a href="#volt"><img src="previews/cards/volt.png" alt="Volt"></a><br><a href="#volt">Preview</a> · <a href="#download">Download</a></td>
 </tr>
 <tr>
-<td width="50%" align="center"><a href="#laptops"><img src="previews/cards/laptops.png" alt="Laptops"></a><br><a href="#laptops">👀 Preview</a> · <a href="#laptop-download">⬇️ Download</a></td>
-<td width="50%" align="center"><a href="#tvs"><img src="previews/cards/tvs.png" alt="TVs"></a><br><a href="#tvs">👀 Preview</a> · <a href="#tv-download">⬇️ Download</a></td>
+<td width="50%" align="center"><a href="#laptops"><img src="previews/cards/laptops.png" alt="Laptops"></a><br><a href="#laptops">Preview</a> · <a href="#laptop-download">Download</a></td>
+<td width="50%" align="center"><a href="#tvs"><img src="previews/cards/tvs.png" alt="TVs"></a><br><a href="#tvs">Preview</a> · <a href="#tv-download">Download</a></td>
 </tr>
 <tr>
-<td colspan="2" align="center"><a href="#themes"><img src="previews/cards/themes.png" width="50%" alt="Themes"></a><br><a href="#themes">👀 See the 4 themes</a></td>
+<td colspan="2" align="center"><a href="#themes"><img src="previews/cards/themes.png" width="50%" alt="Themes"></a><br><a href="#themes">See the 4 themes</a></td>
 </tr>
 </table>
 
 **Not sure?** Pick **🟢 Essential**: it's the easiest to set up. Want to keep an eye on your 12V-2x6 / 12VHPWR cable? Pick **⚡ Volt**.
 
-<p align="center"><a href="#get-started"><b>🧭 Get started</b></a> · <a href="#download"><b>⬇️ Downloads</b></a> · <a href="#whats-new"><b>🆕 What's new</b></a> · <a href="#themes"><b>🎨 Themes</b></a> · <a href="#troubleshooting"><b>🛠️ Troubleshooting</b></a></p>
+<p align="center"><a href="#get-started"><b>Get started</b></a> · <a href="#download"><b>Downloads</b></a> · <a href="#whats-new"><b>What's new</b></a> · <a href="#themes"><b>Themes</b></a> · <a href="#troubleshooting"><b>Troubleshooting</b></a></p>
 
 <a id="get-started"></a>
-## 🧭 Get started
+## Get started
 
-> ⚡ **Already have MSI Afterburner and RTSS? Quick start**
+> **Already have MSI Afterburner and RTSS? Quick start**
 > 1. Install the **[Inter font](#install-inter)**. For Volt only, also **HWiNFO** with [Shared Memory](#hwinfo-setup-shared-memory) on.
 > 2. Afterburner → Settings → **Monitoring**: tick **Framerate**, **Framerate 1% Low** and **Framerate 0.1% Low** (On-Screen Display off).
 > 3. [Download the pack](#download) for your resolution and copy the files from one theme folder into `C:\Program Files (x86)\RivaTuner Statistics Server\Plugins\Client\Overlays`.
@@ -160,20 +94,20 @@ Click a picture to **👀 see it**. Every card also has a **⬇️ Download** li
 >
 > **Nothing showing in game?** Follow the full setup below, step by step.
 
-**New to this?** Takes about 5 minutes. Follow these in order. 👇
+**New to this?** Takes about 5 minutes. Follow these in order.
 
-### 🟢 First: which version do you want?
+### First: which version do you want?
 
-| Version | 👀 Preview | ⬇️ Download | Needs | Shows |
+| Version | Preview | Download | Needs | Shows |
 |---|---|---|---|---|
 | 🟢 **Essential** (easiest) | [See it](#essential) | [Pick your screen](#download) | MSI Afterburner + RTSS | CPU & GPU usage, temps, power, clocks, RAM, VRAM, VRAM temp, FPS, 1% / 0.1% lows, frametime |
 | ⚡ **Volt** | [See it](#volt) | [Pick your screen](#download) | MSI Afterburner + RTSS + **HWiNFO** | All of that **plus the 12V cable voltage** |
-| 💻 **Laptops** | [See it](#laptops) | [Laptop packs](#laptop-download) | MSI Afterburner + RTSS | Slim bars and a card made for laptop screens |
-| 📺 **TVs** | [See it](#tvs) | [TV packs](#tv-download) | MSI Afterburner + RTSS | Big numbers for the couch |
+| **Laptops** | [See it](#laptops) | [Laptop packs](#laptop-download) | MSI Afterburner + RTSS | Slim bars and a card made for laptop screens |
+| **TVs** | [See it](#tvs) | [TV packs](#tv-download) | MSI Afterburner + RTSS | Big numbers for the couch |
 
 **Only Volt needs HWiNFO (step 2).** Everyone else skips it. You can always switch from Essential to Volt later.
 
-### 1️⃣ Install the free programs
+### 1. Install the free programs
 
 | Program | Why you need it |
 |---|---|
@@ -184,7 +118,7 @@ Click a picture to **👀 see it**. Every card also has a **⬇️ Download** li
 > Already have RTSS on its own? It works, but install Afterburner too, or FPS and the lows stay blank. Don't install a second RTSS on top of the one that comes with Afterburner.
 
 <a id="install-inter"></a>
-### 🔤 Install the Inter font
+### Install the Inter font
 
 | # | What to do |
 |---|---|
@@ -195,7 +129,7 @@ Click a picture to **👀 see it**. Every card also has a **⬇️ Download** li
 | 5 | Click **Install for all users**. Some programs only see fonts installed for all users |
 
 <details>
-<summary>📷 Show the pictures</summary>
+<summary>Show the pictures</summary>
 
 <img src="previews/font/1_download.png" width="520" alt="Inter website: Download button">
 
@@ -208,10 +142,10 @@ Click a picture to **👀 see it**. Every card also has a **⬇️ Download** li
 Then **restart RTSS** (close it from the tray and open it again).
 
 <a id="hwinfo-setup-shared-memory"></a>
-### 2️⃣ Turn on HWiNFO Shared Memory ⚡ (Volt only)
+### 2. Turn on HWiNFO Shared Memory (⚡ Volt only)
 
 > [!NOTE]
-> **🛑 Using Essential, a laptop or a TV overlay? You don't need HWiNFO. Skip to [step 3](#afterburner-setup).**
+> **Using Essential, a laptop or a TV overlay? You don't need HWiNFO. Skip to [step 3](#afterburner-setup).**
 
 > [!IMPORTANT]
 > **⚡ Volt only: without this, the 12V cable stays blank.**
@@ -234,7 +168,7 @@ Then **restart RTSS** (close it from the tray and open it again).
 > On the free version, Shared Memory switches itself off after **12 hours**. If 12V goes blank after a long session, tick it again (or restart HWiNFO).
 
 <a id="afterburner-setup"></a>
-### 3️⃣ Set up MSI Afterburner
+### 3. Set up MSI Afterburner
 
 | # | What to do |
 |---|---|
@@ -251,7 +185,7 @@ That's all the overlays need from Afterburner: everything else comes from RTSS i
 Keep Afterburner running in the background.
 
 <a id="rtss-setup"></a>
-### 4️⃣ Set up RTSS (picture guide)
+### 4. Set up RTSS (picture guide)
 
 Open RTSS (the monitor icon in your taskbar tray). The numbers in the pictures match the steps.
 
@@ -291,45 +225,45 @@ Then open the **Plugins** tab:
 Close the Overlay editor for now and click **OK** in Setup. You'll open it again in [step 7](#load-it) to load your overlay.
 
 <a id="download"></a>
-### 5️⃣ Download the pack for your screen
+### 5. Download the pack for your screen
 
 Each pack has every overlay in every theme, sorted into **Dark**, **White**, **Smoke** and **Float** folders. **🟢 Essential** = no HWiNFO needed.
 
-> 💻 **On a laptop?** Use the [laptop packs](#laptop-download) below.
+> **On a laptop?** Use the [laptop packs](#laptop-download) below.
 
 | Screen | Resolution | 🟢 Essential | ⚡ Volt |
 |---|---|---|---|
-| 1080p | `1920x1080` | [⬇️ Download](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/releases/latest/download/Essential.overlays.1920x1080.zip) | [⬇️ Download](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/releases/latest/download/Volt.overlays.1920x1080.zip) |
-| 1440p | `2560x1440` | [⬇️ Download](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/releases/latest/download/Essential.overlays.2560x1440.zip) | [⬇️ Download](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/releases/latest/download/Volt.overlays.2560x1440.zip) |
-| 21:9 ultrawide | `3440x1440` | [⬇️ Download](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/releases/latest/download/Essential.overlays.3440x1440.zip) | [⬇️ Download](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/releases/latest/download/Volt.overlays.3440x1440.zip) |
-| 24:10 ultrawide | `3840x1600` | [⬇️ Download](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/releases/latest/download/Essential.overlays.3840x1600.zip) | [⬇️ Download](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/releases/latest/download/Volt.overlays.3840x1600.zip) |
-| 4K | `3840x2160` | [⬇️ Download](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/releases/latest/download/Essential.overlays.3840x2160.zip) | [⬇️ Download](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/releases/latest/download/Volt.overlays.3840x2160.zip) |
-| 4K, **bigger (1.5×)** 🔍 | `3840x2160` | [⬇️ Download](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/releases/latest/download/Essential.overlays.3840x2160.1.5x.zip) | [⬇️ Download](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/releases/latest/download/Volt.overlays.3840x2160.1.5x.zip) |
-| 4K, **biggest (2×)** 🔍 | `3840x2160` | [⬇️ Download](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/releases/latest/download/Essential.overlays.3840x2160.2x.zip) | [⬇️ Download](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/releases/latest/download/Volt.overlays.3840x2160.2x.zip) |
-| 32:9 super-ultrawide | `5120x1440` | [⬇️ Download](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/releases/latest/download/Essential.overlays.5120x1440.zip) | [⬇️ Download](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/releases/latest/download/Volt.overlays.5120x1440.zip) |
-| 5K2K ultrawide (e.g. LG 45" / 40" 5K2K) | `5120x2160` | [⬇️ Download](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/releases/latest/download/Essential.overlays.5120x2160.zip) | [⬇️ Download](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/releases/latest/download/Volt.overlays.5120x2160.zip) |
-| 32:9 dual-4K (e.g. Samsung Odyssey Neo G9 57") | `7680x2160` | [⬇️ Download](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/releases/latest/download/Essential.overlays.7680x2160.zip) | [⬇️ Download](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/releases/latest/download/Volt.overlays.7680x2160.zip) |
+| 1080p | `1920x1080` | [Download](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/releases/latest/download/Essential.overlays.1920x1080.zip) | [Download](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/releases/latest/download/Volt.overlays.1920x1080.zip) |
+| 1440p | `2560x1440` | [Download](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/releases/latest/download/Essential.overlays.2560x1440.zip) | [Download](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/releases/latest/download/Volt.overlays.2560x1440.zip) |
+| 21:9 ultrawide | `3440x1440` | [Download](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/releases/latest/download/Essential.overlays.3440x1440.zip) | [Download](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/releases/latest/download/Volt.overlays.3440x1440.zip) |
+| 24:10 ultrawide | `3840x1600` | [Download](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/releases/latest/download/Essential.overlays.3840x1600.zip) | [Download](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/releases/latest/download/Volt.overlays.3840x1600.zip) |
+| 4K | `3840x2160` | [Download](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/releases/latest/download/Essential.overlays.3840x2160.zip) | [Download](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/releases/latest/download/Volt.overlays.3840x2160.zip) |
+| 4K, **bigger (1.5×)** | `3840x2160` | [Download](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/releases/latest/download/Essential.overlays.3840x2160.1.5x.zip) | [Download](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/releases/latest/download/Volt.overlays.3840x2160.1.5x.zip) |
+| 4K, **biggest (2×)** | `3840x2160` | [Download](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/releases/latest/download/Essential.overlays.3840x2160.2x.zip) | [Download](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/releases/latest/download/Volt.overlays.3840x2160.2x.zip) |
+| 32:9 super-ultrawide | `5120x1440` | [Download](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/releases/latest/download/Essential.overlays.5120x1440.zip) | [Download](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/releases/latest/download/Volt.overlays.5120x1440.zip) |
+| 5K2K ultrawide (e.g. LG 45" / 40" 5K2K) | `5120x2160` | [Download](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/releases/latest/download/Essential.overlays.5120x2160.zip) | [Download](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/releases/latest/download/Volt.overlays.5120x2160.zip) |
+| 32:9 dual-4K (e.g. Samsung Odyssey Neo G9 57") | `7680x2160` | [Download](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/releases/latest/download/Essential.overlays.7680x2160.zip) | [Download](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/releases/latest/download/Volt.overlays.7680x2160.zip) |
 
 <a id="laptop-download"></a>
-**💻 Laptop packs** (no HWiNFO needed). Two choices for every laptop screen:
+**Laptop packs** (no HWiNFO needed). Two choices for every laptop screen:
 - **Laptop designs**: the slim Notch, Minibar, Island and Card, made for laptops.
 - **Normal designs**: the regular 🟢 Essential overlays (Sleek, Sleek Compact, Rings and the rest), sized for your laptop screen.
 
-| Laptop screen | Resolution | 💻 Laptop designs | 🟢 Normal designs |
+| Laptop screen | Resolution | Laptop designs | Normal designs |
 |---|---|---|---|
-| 💻 Full HD | `1920x1080` | [⬇️ Download](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/releases/latest/download/Laptop.overlays.1920x1080.zip) | [⬇️ Download](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/releases/latest/download/Essential.overlays.1920x1080.zip) |
-| 💻 16:10 (most budget / mid-range gaming laptops) | `1920x1200` | [⬇️ Download](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/releases/latest/download/Laptop.overlays.1920x1200.zip) | [⬇️ Download](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/releases/latest/download/Essential.overlays.1920x1200.zip) |
-| 💻 QHD | `2560x1440` | [⬇️ Download](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/releases/latest/download/Laptop.overlays.2560x1440.zip) | [⬇️ Download](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/releases/latest/download/Essential.overlays.2560x1440.zip) |
-| 💻 16:10 (most new high-end gaming laptops) | `2560x1600` | [⬇️ Download](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/releases/latest/download/Laptop.overlays.2560x1600.zip) | [⬇️ Download](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/releases/latest/download/Essential.overlays.2560x1600.zip) |
-| 💻 16:10 OLED | `2880x1800` | [⬇️ Download](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/releases/latest/download/Laptop.overlays.2880x1800.zip) | [⬇️ Download](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/releases/latest/download/Essential.overlays.2880x1800.zip) |
+| Full HD | `1920x1080` | [Download](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/releases/latest/download/Laptop.overlays.1920x1080.zip) | [Download](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/releases/latest/download/Essential.overlays.1920x1080.zip) |
+| 16:10 (most budget / mid-range gaming laptops) | `1920x1200` | [Download](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/releases/latest/download/Laptop.overlays.1920x1200.zip) | [Download](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/releases/latest/download/Essential.overlays.1920x1200.zip) |
+| QHD | `2560x1440` | [Download](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/releases/latest/download/Laptop.overlays.2560x1440.zip) | [Download](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/releases/latest/download/Essential.overlays.2560x1440.zip) |
+| 16:10 (most new high-end gaming laptops) | `2560x1600` | [Download](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/releases/latest/download/Laptop.overlays.2560x1600.zip) | [Download](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/releases/latest/download/Essential.overlays.2560x1600.zip) |
+| 16:10 OLED | `2880x1800` | [Download](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/releases/latest/download/Laptop.overlays.2880x1800.zip) | [Download](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/releases/latest/download/Essential.overlays.2880x1800.zip) |
 
 <a id="tv-download"></a>
-**📺 TV packs** (no HWiNFO needed, any TV size):
+**TV packs** (no HWiNFO needed, any TV size):
 
 | TV | Resolution | Download |
 |---|---|---|
-| 📺 **4K TV** (43", 55", 65", 75", 85"…) | `3840x2160` | [⬇️ Download TV pack](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/releases/latest/download/TV.overlays.3840x2160.zip) |
-| 📺 1080p TV | `1920x1080` | [⬇️ Download TV pack](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/releases/latest/download/TV.overlays.1920x1080.zip) |
+| **4K TV** (43", 55", 65", 75", 85"…) | `3840x2160` | [Download TV pack](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/releases/latest/download/TV.overlays.3840x2160.zip) |
+| 1080p TV | `1920x1080` | [Download TV pack](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/releases/latest/download/TV.overlays.1920x1080.zip) |
 
 **Not sure about your resolution?** Open Windows **Settings → System → Display → Advanced display** and look at **Desktop mode**. The first two numbers are your resolution (e.g. **5120 × 1440** → download the `5120x1440` pack):
 
@@ -337,7 +271,7 @@ Each pack has every overlay in every theme, sorted into **Dark**, **White**, **S
 
 > The overlays follow your **resolution**, not your screen size: a 27" and a 32" 4K monitor (or a 55" and an 85" 4K TV) use the same pack. Windows display scaling doesn't change them either.
 
-### 6️⃣ Copy the files into the Overlays folder
+### 6. Copy the files into the Overlays folder
 
 Unzip the pack, open the theme folder you want (**Dark**, **White**, **Smoke** or **Float**, or several) and copy **the files inside** straight into RTSS's Overlays folder:
 
@@ -360,7 +294,7 @@ That's where RTSS installs by default. If you installed it somewhere else, open 
 The theme is in the file name: no ending = **Dark**, then `_white`, `_smoke` and `_float`.
 
 <a id="load-it"></a>
-### 7️⃣ Load it and play 🎮
+### 7. Load it and play
 
 Open the Overlay editor the same way as in step 4: **RTSS → Setup → Plugins → select OverlayEditor.dll → Setup**.
 
@@ -380,13 +314,13 @@ Open the Overlay editor the same way as in step 4: **RTSS → Setup → Plugins 
 
 Can't see your overlay in the editor? These are demo pictures. Maximize the Overlay editor (full screen) to see your overlay where it will sit in game: at the top centre, or on the right edge for Sleek Side and Performance.
 
-### 🧰 Optional extras
+### Optional extras
 
 Click the ones you need to open them:
 
 <a id="smooth"></a>
 <details>
-<summary><h3>🧈 Keep it smooth (no stutter)</h3></summary>
+<summary><h3>Keep it smooth (no stutter)</h3></summary>
 
 The overlay itself is light: it redraws every **500 ms** (the RTSS refresh period from [step 4](#rtss-setup)). Stutter usually comes from monitoring apps reading sensors too often, so:
 
@@ -404,7 +338,7 @@ Want the lightest setup? Use **🟢 Essential**: no HWiNFO at all.
 
 <a id="hotkey"></a>
 <details>
-<summary><h3>⌨️ Show / hide the overlay with a hotkey</h3></summary>
+<summary><h3>Show / hide the overlay with a hotkey</h3></summary>
 
 Pick **one** of the two ways. Both do the same thing.
 
@@ -438,7 +372,7 @@ Now press that key in game to show or hide the overlay. Handy for screenshots an
 
 <a id="two-gpus"></a>
 <details>
-<summary><h3>🖥️ CPU with integrated graphics, or two GPUs?</h3></summary>
+<summary><h3>CPU with integrated graphics, or two GPUs?</h3></summary>
 
 **If GPU load, temperature or power show 0 or look wrong, the overlay is probably reading your integrated graphics.**
 
@@ -464,7 +398,7 @@ Tip: watch the **Value** column in Data sources. Once it's right, GPU usage jump
 
 <a id="move-an-overlay"></a>
 <details>
-<summary><h3>📍 Move it anywhere you like</h3></summary>
+<summary><h3>Move it anywhere you like</h3></summary>
 
 1. Open the overlay in the **Overlay editor**.
 2. **⚠️ Turn off "Snap to grid" first!**
@@ -480,7 +414,7 @@ Everything stays lined up, and it remembers the new spot. (RTSS's own position b
 </details>
 
 <details>
-<summary><h3>📦 Only want one overlay?</h3></summary>
+<summary><h3>Only want one overlay?</h3></summary>
 
 Download this repo (**Code → Download ZIP**), then open `overlays/` → the version → the overlay → the theme (`dark`, `white`, `smoke` or `float`) → your resolution, e.g. `overlays/essential/sleek-meters/smoke/2560x1440`. Copy the `.ovl` and its `_atlas.png` into the Overlays folder.
 
@@ -498,28 +432,28 @@ Something not showing up? Check [Troubleshooting](#troubleshooting). Most issues
 
 Every overlay in **Dark, White, Smoke and Float**, for every resolution. Files start with `essential_`. Tap **See all 4 themes** under any overlay.
 
-<p align="center"><a href="#download"><b>⬇️ Download Essential</b></a> · <a href="#get-started">🧭 How to set it up</a> (skip step 2)</p>
+<p align="center"><a href="#download"><b>Download Essential</b></a> · <a href="#get-started">How to set it up</a> (skip step 2)</p>
 
 <table>
 <tr>
-<td width="50%" valign="top" align="center"><img src="previews/thumbs/essential-simple-sleek.png" alt="Simple Sleek"><br><b>Simple Sleek</b><br><sub>One slim pill: CPU and GPU rings with temp, power and clock, FPS, 1% low and frametime</sub><details><summary><sub>🎨 See all 4 themes</sub></summary><img src="previews/essential/simple-sleek.png" alt="Simple Sleek in Dark, White, Smoke and Float"></details></td>
-<td width="50%" valign="top" align="center"><img src="previews/thumbs/essential-sleek.png" alt="Sleek"><br><b>Sleek</b><br><sub>CPU and GPU rings with temp and power, big FPS and 1% low</sub><details><summary><sub>🎨 See all 4 themes</sub></summary><img src="previews/essential/sleek.png" alt="Sleek in Dark, White, Smoke and Float"></details></td>
+<td width="50%" valign="top" align="center"><img src="previews/thumbs/essential-simple-sleek.png" alt="Simple Sleek"><br><b>Simple Sleek</b><br><sub>One slim pill: CPU and GPU rings with temp, power and clock, FPS, 1% low and frametime</sub><details><summary><sub>See all 4 themes</sub></summary><img src="previews/essential/simple-sleek.png" alt="Simple Sleek in Dark, White, Smoke and Float"></details></td>
+<td width="50%" valign="top" align="center"><img src="previews/thumbs/essential-sleek.png" alt="Sleek"><br><b>Sleek</b><br><sub>CPU and GPU rings with temp and power, big FPS and 1% low</sub><details><summary><sub>See all 4 themes</sub></summary><img src="previews/essential/sleek.png" alt="Sleek in Dark, White, Smoke and Float"></details></td>
 </tr>
 <tr>
-<td width="50%" valign="top" align="center"><img src="previews/thumbs/essential-sleek-compact.png" alt="Sleek Compact"><br><b>Sleek Compact</b><br><sub>CPU, GPU (power, clock, RAM / VRAM, VRAM temp) and FPS with 1%, 0.1%, frametime and a graph</sub><details><summary><sub>🎨 See all 4 themes</sub></summary><img src="previews/essential/sleek-compact.png" alt="Sleek Compact in Dark, White, Smoke and Float"></details></td>
-<td width="50%" valign="top" align="center"><img src="previews/thumbs/essential-sleek-meters.png" alt="Sleek Meters"><br><b>Sleek Meters</b><br><sub>Compact with a meter under each value, scaled for a mid-range PC</sub><details><summary><sub>🎨 See all 4 themes</sub></summary><img src="previews/essential/sleek-meters.png" alt="Sleek Meters in Dark, White, Smoke and Float"></details></td>
+<td width="50%" valign="top" align="center"><img src="previews/thumbs/essential-sleek-compact.png" alt="Sleek Compact"><br><b>Sleek Compact</b><br><sub>CPU, GPU (power, clock, RAM / VRAM, VRAM temp) and FPS with 1%, 0.1%, frametime and a graph</sub><details><summary><sub>See all 4 themes</sub></summary><img src="previews/essential/sleek-compact.png" alt="Sleek Compact in Dark, White, Smoke and Float"></details></td>
+<td width="50%" valign="top" align="center"><img src="previews/thumbs/essential-sleek-meters.png" alt="Sleek Meters"><br><b>Sleek Meters</b><br><sub>Compact with a meter under each value, scaled for a mid-range PC</sub><details><summary><sub>See all 4 themes</sub></summary><img src="previews/essential/sleek-meters.png" alt="Sleek Meters in Dark, White, Smoke and Float"></details></td>
 </tr>
 <tr>
-<td width="50%" valign="top" align="center"><img src="previews/thumbs/essential-sleek-meters-universal.png" alt="Sleek Meters Universal"><br><b>Sleek Meters Universal</b><br><sub>Meters scaled for <b>any</b> PC, up to an RTX 5090 (<a href="#meter-scales">scales</a>)</sub><details><summary><sub>🎨 See all 4 themes</sub></summary><img src="previews/essential/sleek-meters-universal.png" alt="Sleek Meters Universal in Dark, White, Smoke and Float"></details></td>
-<td width="50%" valign="top" align="center"><img src="previews/thumbs/essential-sleek-rings.png" alt="Sleek Rings"><br><b>Sleek Rings</b><br><sub>Double rings: load outside, temperature inside</sub><details><summary><sub>🎨 See all 4 themes</sub></summary><img src="previews/essential/sleek-rings.png" alt="Sleek Rings in Dark, White, Smoke and Float"></details></td>
+<td width="50%" valign="top" align="center"><img src="previews/thumbs/essential-sleek-meters-universal.png" alt="Sleek Meters Universal"><br><b>Sleek Meters Universal</b><br><sub>Meters scaled for <b>any</b> PC, up to an RTX 5090 (<a href="#meter-scales">scales</a>)</sub><details><summary><sub>See all 4 themes</sub></summary><img src="previews/essential/sleek-meters-universal.png" alt="Sleek Meters Universal in Dark, White, Smoke and Float"></details></td>
+<td width="50%" valign="top" align="center"><img src="previews/thumbs/essential-sleek-rings.png" alt="Sleek Rings"><br><b>Sleek Rings</b><br><sub>Double rings: load outside, temperature inside</sub><details><summary><sub>See all 4 themes</sub></summary><img src="previews/essential/sleek-rings.png" alt="Sleek Rings in Dark, White, Smoke and Float"></details></td>
 </tr>
 <tr>
-<td width="50%" valign="top" align="center"><img src="previews/thumbs/essential-sleek-side.png" width="45%" alt="Sleek Side"><br><b>Sleek Side</b><br><sub>A panel for the side of the screen with CPU / GPU load graphs, VRAM temp and FPS</sub><details><summary><sub>🎨 See all 4 themes</sub></summary><img src="previews/essential/sleek-side.png" alt="Sleek Side in Dark, White, Smoke and Float"></details></td>
-<td width="50%" valign="top" align="center"><img src="previews/thumbs/essential-performance.png" width="45%" alt="Performance"><br><b>Performance</b><br><sub>Every number for benchmarking: voltage, fan, VRAM temp and graphs</sub><details><summary><sub>🎨 See all 4 themes</sub></summary><img src="previews/essential/performance.png" alt="Performance in Dark, White, Smoke and Float"></details></td>
+<td width="50%" valign="top" align="center"><img src="previews/thumbs/essential-sleek-side.png" width="45%" alt="Sleek Side"><br><b>Sleek Side</b><br><sub>A panel for the side of the screen with CPU / GPU load graphs, VRAM temp and FPS</sub><details><summary><sub>See all 4 themes</sub></summary><img src="previews/essential/sleek-side.png" alt="Sleek Side in Dark, White, Smoke and Float"></details></td>
+<td width="50%" valign="top" align="center"><img src="previews/thumbs/essential-performance.png" width="45%" alt="Performance"><br><b>Performance</b><br><sub>Every number for benchmarking: voltage, fan, VRAM temp and graphs</sub><details><summary><sub>See all 4 themes</sub></summary><img src="previews/essential/performance.png" alt="Performance in Dark, White, Smoke and Float"></details></td>
 </tr>
 </table>
 
-Gaming laptop? See [💻 Laptops](#laptops).
+Gaming laptop? See [Laptops](#laptops).
 
 ---
 
@@ -530,40 +464,40 @@ Gaming laptop? See [💻 Laptops](#laptops).
 
 Volt reads your graphics card's 12V cable voltage through HWiNFO ([step 2](#hwinfo-setup-shared-memory)). Files start with `volt_`. Tap **See all 4 themes** under any overlay.
 
-<p align="center"><a href="#download"><b>⬇️ Download Volt</b></a> · <a href="#get-started">🧭 How to set it up</a> (do every step, including step 2)</p>
+<p align="center"><a href="#download"><b>Download Volt</b></a> · <a href="#get-started">How to set it up</a> (do every step, including step 2)</p>
 
 <table>
 <tr>
-<td width="50%" valign="top" align="center"><img src="previews/thumbs/volt-sleek-compact.png" alt="Sleek Compact"><br><b>Sleek Compact</b><br><sub>Full stats in one wide bar, with a frametime graph and the 12V cable voltage</sub><details><summary><sub>🎨 See all 4 themes</sub></summary><img src="previews/volt/sleek-compact.png" alt="Sleek Compact in Dark, White, Smoke and Float"></details></td>
-<td width="50%" valign="top" align="center"><img src="previews/thumbs/volt-sleek-meters.png" alt="Sleek Meters"><br><b>Sleek Meters</b><br><sub>A thin meter under every value, so you see how close each one is to its limit</sub><details><summary><sub>🎨 See all 4 themes</sub></summary><img src="previews/volt/sleek-meters.png" alt="Sleek Meters in Dark, White, Smoke and Float"></details></td>
+<td width="50%" valign="top" align="center"><img src="previews/thumbs/volt-sleek-compact.png" alt="Sleek Compact"><br><b>Sleek Compact</b><br><sub>Full stats in one wide bar, with a frametime graph and the 12V cable voltage</sub><details><summary><sub>See all 4 themes</sub></summary><img src="previews/volt/sleek-compact.png" alt="Sleek Compact in Dark, White, Smoke and Float"></details></td>
+<td width="50%" valign="top" align="center"><img src="previews/thumbs/volt-sleek-meters.png" alt="Sleek Meters"><br><b>Sleek Meters</b><br><sub>A thin meter under every value, so you see how close each one is to its limit</sub><details><summary><sub>See all 4 themes</sub></summary><img src="previews/volt/sleek-meters.png" alt="Sleek Meters in Dark, White, Smoke and Float"></details></td>
 </tr>
 <tr>
-<td width="50%" valign="top" align="center"><img src="previews/thumbs/volt-sleek-meters-universal.png" alt="Sleek Meters Universal"><br><b>Sleek Meters Universal</b><br><sub>Meters scaled for <b>any</b> build, up to an RTX 5090 (<a href="#meter-scales">scales</a>)</sub><details><summary><sub>🎨 See all 4 themes</sub></summary><img src="previews/volt/sleek-meters-universal.png" alt="Sleek Meters Universal in Dark, White, Smoke and Float"></details></td>
-<td width="50%" valign="top" align="center"><img src="previews/thumbs/volt-sleek-rings.png" alt="Sleek Rings"><br><b>Sleek Rings</b><br><sub>Activity-style double rings: load outside, temperature inside</sub><details><summary><sub>🎨 See all 4 themes</sub></summary><img src="previews/volt/sleek-rings.png" alt="Sleek Rings in Dark, White, Smoke and Float"></details></td>
+<td width="50%" valign="top" align="center"><img src="previews/thumbs/volt-sleek-meters-universal.png" alt="Sleek Meters Universal"><br><b>Sleek Meters Universal</b><br><sub>Meters scaled for <b>any</b> build, up to an RTX 5090 (<a href="#meter-scales">scales</a>)</sub><details><summary><sub>See all 4 themes</sub></summary><img src="previews/volt/sleek-meters-universal.png" alt="Sleek Meters Universal in Dark, White, Smoke and Float"></details></td>
+<td width="50%" valign="top" align="center"><img src="previews/thumbs/volt-sleek-rings.png" alt="Sleek Rings"><br><b>Sleek Rings</b><br><sub>Activity-style double rings: load outside, temperature inside</sub><details><summary><sub>See all 4 themes</sub></summary><img src="previews/volt/sleek-rings.png" alt="Sleek Rings in Dark, White, Smoke and Float"></details></td>
 </tr>
 <tr>
-<td width="50%" valign="top" align="center"><img src="previews/thumbs/volt-sleek-side.png" width="45%" alt="Sleek Side"><br><b>Sleek Side</b><br><sub>A side panel with CPU and GPU graphs, VRAM temperature and the 12V cable</sub><details><summary><sub>🎨 See all 4 themes</sub></summary><img src="previews/volt/sleek-side.png" alt="Sleek Side in Dark, White, Smoke and Float"></details></td>
-<td width="50%" valign="top" align="center"><img src="previews/thumbs/volt-performance.png" width="45%" alt="Performance"><br><b>Performance</b><br><sub>Every number for benchmarking, plus a 12V section</sub><details><summary><sub>🎨 See all 4 themes</sub></summary><img src="previews/volt/performance.png" alt="Performance in Dark, White, Smoke and Float"></details></td>
+<td width="50%" valign="top" align="center"><img src="previews/thumbs/volt-sleek-side.png" width="45%" alt="Sleek Side"><br><b>Sleek Side</b><br><sub>A side panel with CPU and GPU graphs, VRAM temperature and the 12V cable</sub><details><summary><sub>See all 4 themes</sub></summary><img src="previews/volt/sleek-side.png" alt="Sleek Side in Dark, White, Smoke and Float"></details></td>
+<td width="50%" valign="top" align="center"><img src="previews/thumbs/volt-performance.png" width="45%" alt="Performance"><br><b>Performance</b><br><sub>Every number for benchmarking, plus a 12V section</sub><details><summary><sub>See all 4 themes</sub></summary><img src="previews/volt/performance.png" alt="Performance in Dark, White, Smoke and Float"></details></td>
 </tr>
 </table>
 
 ---
 
 <a id="laptops"></a>
-## 💻 Laptops
+## Laptops
 
 **Small, slim designs made for laptop screens, where every pixel counts.**
 
-Only need **MSI Afterburner + RTSS**. No VRAM readings (most laptops don't report them), and the temperature colours are tuned for laptops: CPU turns amber at 90° and red at 95°, GPU at 85° and 92°. In the [💻 laptop packs](#laptop-download).
+Only need **MSI Afterburner + RTSS**. No VRAM readings (most laptops don't report them), and the temperature colours are tuned for laptops: CPU turns amber at 90° and red at 95°, GPU at 85° and 92°. In the [laptop packs](#laptop-download).
 
-<p align="center"><a href="#laptop-download"><b>⬇️ Download a laptop pack</b></a> · <a href="#get-started">🧭 How to set it up</a> (skip step 2)</p>
+<p align="center"><a href="#laptop-download"><b>Download a laptop pack</b></a> · <a href="#get-started">How to set it up</a> (skip step 2)</p>
 
 <table>
-<tr><td align="center"><img src="previews/thumbs/laptop-notch.png" alt="Notch"><br><b>Notch</b><br><sub>Top centre, like a phone's notch: CPU and GPU rings with temperatures, FPS in the middle</sub><details><summary><sub>🎨 See all 4 themes</sub></summary><img src="previews/laptop/notch.png" alt="Notch in Dark, White, Smoke and Float"></details></td></tr>
-<tr><td align="center"><img src="previews/thumbs/laptop-minibar.png" alt="Minibar"><br><b>Minibar</b><br><sub>A small bar: CPU and GPU rings with temperatures, FPS and 1% low</sub><details><summary><sub>🎨 See all 4 themes</sub></summary><img src="previews/laptop/minibar.png" alt="Minibar in Dark, White, Smoke and Float"></details></td></tr>
-<tr><td align="center"><img src="previews/thumbs/laptop-island.png" alt="Island"><br><b>Island</b><br><sub>One slim line: CPU and GPU usage and temperature, FPS and 1% low</sub><details><summary><sub>🎨 See all 4 themes</sub></summary><img src="previews/laptop/island.png" alt="Island in Dark, White, Smoke and Float"></details></td></tr>
-<tr><td align="center"><img src="previews/thumbs/laptop-island-time.png" alt="Island Time"><br><b>Island Time</b><br><sub>The same line with a clock, so you see the time without leaving your game</sub><details><summary><sub>🎨 See all 4 themes</sub></summary><img src="previews/laptop/island-time.png" alt="Island Time in Dark, White, Smoke and Float"></details></td></tr>
-<tr><td align="center"><img src="previews/thumbs/laptop-card.png" width="30%" alt="Card"><br><b>Card</b><br><sub>A small card in the top-left corner: FPS, 1% low, CPU and GPU temperature, usage and power</sub><details><summary><sub>🎨 See all 4 themes</sub></summary><img src="previews/laptop/card.png" alt="Card in Dark, White, Smoke and Float"></details></td></tr>
+<tr><td align="center"><img src="previews/thumbs/laptop-notch.png" alt="Notch"><br><b>Notch</b><br><sub>Top centre, like a phone's notch: CPU and GPU rings with temperatures, FPS in the middle</sub><details><summary><sub>See all 4 themes</sub></summary><img src="previews/laptop/notch.png" alt="Notch in Dark, White, Smoke and Float"></details></td></tr>
+<tr><td align="center"><img src="previews/thumbs/laptop-minibar.png" alt="Minibar"><br><b>Minibar</b><br><sub>A small bar: CPU and GPU rings with temperatures, FPS and 1% low</sub><details><summary><sub>See all 4 themes</sub></summary><img src="previews/laptop/minibar.png" alt="Minibar in Dark, White, Smoke and Float"></details></td></tr>
+<tr><td align="center"><img src="previews/thumbs/laptop-island.png" alt="Island"><br><b>Island</b><br><sub>One slim line: CPU and GPU usage and temperature, FPS and 1% low</sub><details><summary><sub>See all 4 themes</sub></summary><img src="previews/laptop/island.png" alt="Island in Dark, White, Smoke and Float"></details></td></tr>
+<tr><td align="center"><img src="previews/thumbs/laptop-island-time.png" alt="Island Time"><br><b>Island Time</b><br><sub>The same line with a clock, so you see the time without leaving your game</sub><details><summary><sub>See all 4 themes</sub></summary><img src="previews/laptop/island-time.png" alt="Island Time in Dark, White, Smoke and Float"></details></td></tr>
+<tr><td align="center"><img src="previews/thumbs/laptop-card.png" width="30%" alt="Card"><br><b>Card</b><br><sub>A small card in the top-left corner: FPS, 1% low, CPU and GPU temperature, usage and power</sub><details><summary><sub>See all 4 themes</sub></summary><img src="previews/laptop/card.png" alt="Card in Dark, White, Smoke and Float"></details></td></tr>
 </table>
 
 Want a bigger desktop design on your laptop instead? The Essential and Volt packs also come in **1920x1200**, **2560x1600** and **2880x1800**.
@@ -571,21 +505,21 @@ Want a bigger desktop design on your laptop instead? The Essential and Volt pack
 ---
 
 <a id="tvs"></a>
-## 📺 TVs
+## TVs
 
 **Big numbers you can read from the couch.**
 
-Made and tested on **55" and 65" 4K TVs** from about 3 m away. Only need **MSI Afterburner + RTSS** (no HWiNFO). Files start with `tv_` and end in `_4k` or `_1080p`. In the [📺 TV packs](#tv-download).
+Made and tested on **55" and 65" 4K TVs** from about 3 m away. Only need **MSI Afterburner + RTSS** (no HWiNFO). Files start with `tv_` and end in `_4k` or `_1080p`. In the [TV packs](#tv-download).
 
 <p align="center"><img src="previews/tv.png" alt="TV Pill and TV Side on a 4K TV"></p>
 
-<p align="center"><a href="#tv-download"><b>⬇️ Download a TV pack</b></a> · <a href="#get-started">🧭 How to set it up</a> (skip step 2)</p>
+<p align="center"><a href="#tv-download"><b>Download a TV pack</b></a> · <a href="#get-started">How to set it up</a> (skip step 2)</p>
 
 <table>
-<tr><td align="center"><img src="previews/thumbs/tv-pill.png" alt="TV Pill"><br><b>TV Pill</b><br><sub>Big CPU and GPU rings with temperature and power, FPS and 1% low</sub><details><summary><sub>🎨 See all 4 themes</sub></summary><img src="previews/tv/pill.png" alt="TV Pill in Dark, White, Smoke and Float"></details></td></tr>
-<tr><td align="center"><img src="previews/thumbs/tv-line.png" alt="TV Line"><br><b>TV Line</b><br><sub>One slim line with usage rings, temperatures, FPS and 1% low</sub><details><summary><sub>🎨 See all 4 themes</sub></summary><img src="previews/tv/line.png" alt="TV Line in Dark, White, Smoke and Float"></details></td></tr>
-<tr><td align="center"><img src="previews/thumbs/tv-box.png" alt="TV Box"><br><b>TV Box</b><br><sub>Three big columns: FPS, CPU and GPU</sub><details><summary><sub>🎨 See all 4 themes</sub></summary><img src="previews/tv/box.png" alt="TV Box in Dark, White, Smoke and Float"></details></td></tr>
-<tr><td align="center"><img src="previews/thumbs/tv-side.png" width="30%" alt="TV Side"><br><b>TV Side</b><br><sub>A panel on the right edge: FPS, CPU and GPU with load, power, VRAM and VRAM temp</sub><details><summary><sub>🎨 See all 4 themes</sub></summary><img src="previews/tv/side.png" alt="TV Side in Dark, White, Smoke and Float"></details></td></tr>
+<tr><td align="center"><img src="previews/thumbs/tv-pill.png" alt="TV Pill"><br><b>TV Pill</b><br><sub>Big CPU and GPU rings with temperature and power, FPS and 1% low</sub><details><summary><sub>See all 4 themes</sub></summary><img src="previews/tv/pill.png" alt="TV Pill in Dark, White, Smoke and Float"></details></td></tr>
+<tr><td align="center"><img src="previews/thumbs/tv-line.png" alt="TV Line"><br><b>TV Line</b><br><sub>One slim line with usage rings, temperatures, FPS and 1% low</sub><details><summary><sub>See all 4 themes</sub></summary><img src="previews/tv/line.png" alt="TV Line in Dark, White, Smoke and Float"></details></td></tr>
+<tr><td align="center"><img src="previews/thumbs/tv-box.png" alt="TV Box"><br><b>TV Box</b><br><sub>Three big columns: FPS, CPU and GPU</sub><details><summary><sub>See all 4 themes</sub></summary><img src="previews/tv/box.png" alt="TV Box in Dark, White, Smoke and Float"></details></td></tr>
+<tr><td align="center"><img src="previews/thumbs/tv-side.png" width="30%" alt="TV Side"><br><b>TV Side</b><br><sub>A panel on the right edge: FPS, CPU and GPU with load, power, VRAM and VRAM temp</sub><details><summary><sub>See all 4 themes</sub></summary><img src="previews/tv/side.png" alt="TV Side in Dark, White, Smoke and Float"></details></td></tr>
 </table>
 
 Only copy in **one** TV pack, the one that matches your TV's resolution. TV size doesn't matter: a 55" and an 85" 4K TV use the same 4K pack.
@@ -593,7 +527,7 @@ Only copy in **one** TV pack, the one that matches your TV's resolution. TV size
 ---
 
 <a id="themes"></a>
-## 🎨 Themes
+## Themes
 
 Every overlay (Essential, Volt, laptop and TV) comes in four themes:
 
@@ -601,13 +535,13 @@ Every overlay (Essential, Volt, laptop and TV) comes in four themes:
 |---|---|---|
 | **Dark** | `dark` / no ending | Dark panel, white text |
 | **White** | `white` / `_white` | Soft light-grey panel with dark text, toned down so it isn't glaring. Turn off **On-Screen Display shadow** in RTSS for sharp text |
-| **Smoke** 🆕 | `smoke` / `_smoke` | Tinted glass, lighter at the top and darker at the bottom, with a thin soft edge. You can tell the game is behind it, but it never fights with the numbers |
+| **Smoke** | `smoke` / `_smoke` | Tinted glass, lighter at the top and darker at the bottom, with a thin soft edge. You can tell the game is behind it, but it never fights with the numbers |
 | **Float** | `float` / `_float` | No panel at all: just the numbers, rings and meters with a drop shadow. Least distracting, and nice on OLED screens |
 
 ![Dark, White, Smoke and Float](previews/themes_all.png)
 
 <a id="smoke"></a>
-### 🌫️ Why Smoke replaced Clear
+### Why Smoke replaced Clear
 
 The old **Clear** theme was a mostly see-through panel. In game it let too much of the picture show through: the text wasn't sharp, and anything bright or busy behind it (sky, water, fences) pulled your eyes away from the game. RTSS can't blur what's behind an overlay, so a real "frosted glass" isn't possible. Smoke is the next best thing: a tinted panel that stays readable on any scene.
 
@@ -616,21 +550,30 @@ The old **Clear** theme was a mostly see-through panel. In game it let too much 
 ---
 
 <a id="old-names"></a>
-## 🏷️ Switching from older versions
+## Switching from older versions
 
 The old copies don't get replaced automatically. RTSS also keeps showing an old picture until it's fully closed, so **exit RTSS and Afterburner once** after copying in new files.
 
 | You had | Now | What to do |
 |---|---|---|
 | **Clear** theme (`…_clear.ovl`) | **Smoke** (`…_smoke.ovl`) | Delete the old `…_clear` files from the Overlays folder and load the `…_smoke` ones |
-| **Island Bar / Island Bar Time** | The new [💻 laptop designs](#laptops) | Delete the `…island_bar…` files and copy in a laptop pack |
+| **Island Bar / Island Bar Time** | The new [laptop designs](#laptops) | Delete the `…island_bar…` files and copy in a laptop pack |
 | **Volt Sleek** and the Volt **no 12V** versions (`…no12v…`) | Removed | Delete them. Use **Essential Sleek** instead of Volt Sleek; if your card doesn't report 12V, use **Essential** |
-| Old **TV Pill / TV Side** | The new [📺 TV designs](#tvs) | Delete the old `tv_…` files, then copy in the TV pack for your TV |
+| Old **TV Pill / TV Side** | The new [TV designs](#tvs) | Delete the old `tv_…` files, then copy in the TV pack for your TV |
 | **MSI Edition** (`msi_…`) or the original overlays (`sleek.ovl`, `performance_overlay.ovl`…) | **🟢 Essential** (`essential_…`) / **⚡ Volt** (`volt_…`) | Copy in the new pack, then delete the old files so they don't show twice in **Layouts → Load** |
 
 If you moved an overlay in the Overlay editor, move the new one the same way and save it.
 
-## 📝 Notes
+<details>
+<summary><b>Old (1.5) vs new (2.0)</b> (click to open)</summary>
+
+<p align="center"><img src="previews/old_vs_new.png" alt="Old 1.5 overlays next to the new 2.0 versions"></p>
+
+Thinner rings, numbers centred in the rings, VRAM temperature added, cleaner spacing, and the Power / Thermal limit text removed.
+
+</details>
+
+## Notes
 
 - The **12V cable** reading needs a graphics card that reports its 16-pin connector voltage in HWiNFO. On cards that don't, use **Essential**.
 - **The 12V monitor is a visual hint, not a safety system.** It only changes colour on the overlay: no pop-up or sound, so it only helps if you happen to look at it. Readings depend on your card's sensors and can be imprecise, and most cards report one voltage for the whole connector. It's no substitute for a properly seated, undamaged cable. For a real alert, set an alarm on the 12V reading in HWiNFO.
@@ -650,7 +593,7 @@ If you moved an overlay in the Overlay editor, move the new one the same way and
 - On the 4K **1.5×** and **2×** versions, some rings and meters move in slightly bigger steps, so the picture fits RTSS's size limit.
 
 <a id="troubleshooting"></a>
-## 🛠️ Troubleshooting
+## Troubleshooting
 
 | Problem | Fix |
 |---|---|
@@ -672,14 +615,16 @@ If you moved an overlay in the Overlay editor, move the new one the same way and
 <a id="monitors-and-widgets"></a>
 # <img src="previews/brand/monitors-icon.png" width="54" align="absmiddle" alt="Monitors & Widgets icon"> Monitors & Widgets
 
-<p align="center"><a href="#mw2"><b>🆕 2.0 beta</b></a> · <a href="#mw2-install"><b>Set up 2.0 beta</b></a> · <a href="#rainmeter"><b>1.7.1 (stable)</b></a> · <a href="#monitor-setup"><b>Set up 1.7.1</b></a></p>
+<p align="center"><a href="#mw2"><b>2.0 beta</b></a> · <a href="#mw2-install"><b>Set up 2.0 beta</b></a> · <a href="#rainmeter"><b>1.7.1 (stable)</b></a> · <a href="#monitor-setup"><b>Set up 1.7.1</b></a></p>
 
 <a id="mw2"></a>
 ## <img src="previews/brand/monitors-icon.png" width="44" align="absmiddle" alt="Monitors & Widgets icon"> Monitors & Widgets 2.0 beta (Rainmeter + MSI Afterburner or HWiNFO)
 
 **A dashboard for your desktop: a clock, your photo, GIF or video, what is playing, your apps, CPU, GPU, memory, FPS, network and drives.**
 
-<p align="center"><a href="#mw2-install"><b>⬇️ Download and set up</b></a> · about 5 minutes</p>
+**In 2.0:** 55 dashboards and widgets, 62 looks in one click with 51 accents and your own colours, hand-made Themes with their own art, fonts and ornaments, one Scale slider from 1 to 300 %, photos, GIFs and videos on the dashboard, and a new Menu with motion made in Blender.
+
+<p align="center"><a href="#mw2-install"><b>Download and set up</b></a> · about 5 minutes</p>
 
 ![Monitors & Widgets 2.0 beta on a 32:9 screen](previews/mw2/dashboard-32x9.png)
 
@@ -692,9 +637,9 @@ Pick yours in **Menu → Size and place → Dashboard**. Every one comes as **Ca
 
 | Your screen | Dashboards |
 |---|---|
-| 🖥️ **32:9 super ultrawide** | A full dashboard, a Photo Hero, a Dock and a Band |
-| 🖥️ **21:9 ultrawide** | A full dashboard, a Photo Hero, a Dock and a Band |
-| 🖥️ **16:9** | 16:9, Widescreen, Alternate, a Photo Hero, a Dock and a Band |
+| **32:9 super ultrawide** | A full dashboard, a Photo Hero, a Dock and a Band |
+| **21:9 ultrawide** | A full dashboard, a Photo Hero, a Dock and a Band |
+| **16:9** | 16:9, Widescreen, Alternate, a Photo Hero, a Dock and a Band |
 | **A 16:9 screen stood on its side** | 16:9 Portrait and 16:9 Portrait Widescreen. Five more are shown as "Not ready · concept" |
 | **Bar screens** | Corsair Xeneon Edge 2560x720 · Lian Li 8.8in 1920x480 · Lian Li 9.2in O11 Vision-M 1920x462 · Lian Li Lancool 207 1600x720 |
 | **Case screens** | Corsair Xeneon Edge 720x2560 · HYTE Y70 Touch 1100x3840 · HYTE Y70 Touch Infinite 688x2560 and 682x2560 · Lian Li 8.8in 480x1920 · Lian Li Lancool 207 720x1600 |
@@ -747,7 +692,7 @@ Right-click the dashboard → **Menu...** Everything is set by clicking. No file
 | **System** | Sensors (read from MSI Afterburner or HWiNFO), the FPS graph's top, your files, the Menu's style, reset |
 
 <a id="mw2-install"></a>
-### ⬇️ Set it up (about 5 minutes)
+### Set it up (about 5 minutes)
 
 **You need:** Windows 10 or 11 (64-bit), [Rainmeter](https://www.rainmeter.net) 5.0 or newer, and [MSI Afterburner](https://www.msi.com/Landing/afterburner) running for the processor and graphics card readings. For the frame rate, keep RTSS running too (it comes with Afterburner).
 
@@ -767,7 +712,7 @@ Right-click the dashboard → **Menu...** Everything is set by clicking. No file
 - **Browser videos in the Photo card (optional):** add the small [browser extension](#mw2-extension), a picture guide is just below.
 
 <a id="mw2-extension"></a>
-### 🌐 Browser videos in the Photo card (optional, picture guide)
+### Browser videos in the Photo card (optional, picture guide)
 
 With the extension, a video you play in your browser goes into the Photo card. It works in **Brave, Chrome, Vivaldi, Opera GX** and other Chromium browsers. Monitors & Widgets 2.0 beta must be installed first: the extension talks to it.
 
@@ -810,11 +755,11 @@ With the extension, a video you play in your browser goes into the Photo card. I
 
 **Your stats on a second monitor, a case screen (HYTE, Lian Li), a Corsair Xeneon Edge or your desktop, live while you play.**
 
-> 🆕 **[Monitors & Widgets 2.0 beta](#mw2)** is out and installs beside this one. Everything below is for **1.7.1**, the stable version. [Roadmap](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/discussions/12)
+> **[Monitors & Widgets 2.0 beta](#mw2)** is out and installs beside this one. Everything below is for **1.7.1**, the stable version. [Roadmap](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/discussions/12)
 
 RTSS overlays only show **inside a game**. Monitors & Widgets is a set of **Rainmeter** skins that sit on the **desktop** of any screen instead, in the same Apple style. It only needs **MSI Afterburner + Rainmeter**: no HWiNFO, and nothing to set up in RTSS (it installs with Afterburner and only passes the FPS along).
 
-<p align="center"><a href="#monitor-setup"><b>⬇️ Download and set up</b></a> · about 5 minutes</p>
+<p align="center"><a href="#monitor-setup"><b>Download and set up</b></a> · about 5 minutes</p>
 
 ![Monitors & Widgets on a second screen](previews/rainmeter/second-screen.png)
 
@@ -826,7 +771,7 @@ Every layout comes two ways: **Cards** are separate rounded cards with your wall
 
 | Your screen | Resolution | Load this |
 |---|---|---|
-| <a id="mw-second"></a>🖥️ **Second monitor** (1080p, 1440p, 4K) | 16:9 | **Second Monitor → 16x9** |
+| <a id="mw-second"></a>**Second monitor** (1080p, 1440p, 4K) | 16:9 | **Second Monitor → 16x9** |
 | Second monitor, smaller strip (no performance chart) | 16:9 | **Second Monitor → 16x9 Compact** |
 | Monitor turned upright | 1080x1920 | **Second Monitor → Portrait** |
 | Monitor turned upright, top half only | 1080x1920 | **Second Monitor → Portrait Compact** |
@@ -839,7 +784,7 @@ Every layout comes two ways: **Cards** are separate rounded cards with your wall
 | **Lian Li Lancool 207 Digital**, set to portrait | 720x1600 | **Case Screen (upright) → Lian Li Lancool 207 720x1600** |
 | <a id="mw-xeneon"></a>**Corsair Xeneon Edge** (14.5"), sideways | 2560x720 | **Bar Screen (sideways) → Corsair Xeneon Edge 2560x720** |
 | **Corsair Xeneon Edge**, upright | 720x2560 | **Case Screen (upright) → Corsair Xeneon Edge 720x2560** |
-| <a id="mw-desktop"></a>💻 **Desktop widgets** | any | **Desktop Widgets → Horizontal** (Horizontal, Horizontal 2) or **Vertical** (Vertical, Sidebar, Sidebar 2) |
+| <a id="mw-desktop"></a>**Desktop widgets** | any | **Desktop Widgets → Horizontal** (Horizontal, Horizontal 2) or **Vertical** (Vertical, Sidebar, Sidebar 2) |
 
 - Each file ends in **- Cards** or **- Box**, for example **16x9 - Box**.
 - Rainmeter shows **one file per folder** at a time, so loading Sidebar 2 swaps out Sidebar.
@@ -848,7 +793,7 @@ Every layout comes two ways: **Cards** are separate rounded cards with your wall
 - The **Settings** folder is the Menu. You don't load it yourself; it opens when you right-click a skin → **Menu…**
 
 <details>
-<summary><b>👀 See every layout</b> (click to open)</summary>
+<summary><b>See every layout</b> (click to open)</summary>
 
 <table>
 <tr>
@@ -885,11 +830,11 @@ Right-click any Monitors & Widgets skin → **Menu…**. Everything is controlle
 | **Theme: Dark / White / Smoke / Tint / Float** | **Smoke** is tinted glass, like the overlays. **Tint** is the older, more see-through look (it used to be called Clear). Had **Clear** picked? You now get **Tint** |
 | **Corners: Rounded / Square** | Square looks cleaner when a skin sits in the corner of a screen |
 | **Clock: 12-hour / 24-hour** | How the time shows on every clock, e.g. **12:17** or **00:17**. 12-hour is the default |
-| **Date: 21 October / October 21 / 10/21/2026** 🆕 | How the date shows on every layout. Day first is the default |
+| **Date: 21 October / October 21 / 10/21/2026** | How the date shows on every layout. Day first is the default |
 | **Fill a screen: Screen 1 / 2 / 3 / Center** | **Screen 1 / 2 / 3** fills that whole screen: the one for a case screen or a second monitor. **Center** puts it back in the middle of its screen. Not sure which number is which? In **Manage**, the **Display monitor** list shows each screen's number |
-| **Size** | A set size you can drag anywhere, from **1% to 300%** 🆕: drag the **slider**, use **−** / **+** or the mouse wheel for 1% steps, or click the **% number** and type a size. **Reset** goes back to **100%**, the real size it has on the case screen. A layout never grows bigger than its screen |
+| **Size** | A set size you can drag anywhere, from **1% to 300%**: drag the **slider**, use **−** / **+** or the mouse wheel for 1% steps, or click the **% number** and type a size. **Reset** goes back to **100%**, the real size it has on the case screen. A layout never grows bigger than its screen |
 | **FPS chart top: Auto / 60 / 120 / 144 / 165 / 240 / 360 / 480** | The top of the FPS charts. Pick your **FPS cap**, or your **monitor's refresh rate** if you don't cap. **Auto** zooms to your recent FPS |
-| **Memory bars: Off / On** 🆕 | **On** adds "of 32 GB" and a bar under RAM and VRAM, using your PC's real sizes. A bar turns **red** above 90%. **Off** shows plain numbers (the default) |
+| **Memory bars: Off / On** | **On** adds "of 32 GB" and a bar under RAM and VRAM, using your PC's real sizes. A bar turns **red** above 90%. **Off** shows plain numbers (the default) |
 | **GPU: First / Second** | Pick **Second** if your PC has integrated graphics and the GPU numbers look wrong |
 
 ![Options: Memory bars off and on, and the date](previews/rainmeter/options.png)
@@ -897,9 +842,9 @@ Right-click any Monitors & Widgets skin → **Menu…**. Everything is controlle
 ![Dark, White, Smoke, Tint and Float](previews/rainmeter/themes.png)
 
 <a id="monitor-setup"></a>
-### ⬇️ Set it up (about 5 minutes)
+### Set it up (about 5 minutes)
 
-**1️⃣ Install the programs**
+**1. Install the programs**
 
 | Program | What it does |
 |---|---|
@@ -908,7 +853,7 @@ Right-click any Monitors & Widgets skin → **Menu…**. Everything is controlle
 
 You **don't** need to install the Inter font for this one: it comes inside the pack.
 
-**2️⃣ Turn on the readings in MSI Afterburner**
+**2. Turn on the readings in MSI Afterburner**
 
 Open Afterburner → **Settings → Monitoring**. Scroll through the list, tick each of these, then press **Apply** and **OK**:
 
@@ -924,7 +869,7 @@ Anything that isn't ticked shows **"–"** on the skin. FPS, the lows and frame 
 
 ![Afterburner monitoring tab](previews/setup/ab_monitoring.png)
 
-**3️⃣ Install the skin**
+**3. Install the skin**
 
 Download **`Monitors and Widgets 1.7.1.rmskin`** from the [Monitors & Widgets 1.7.1 release](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/releases/tag/monitor-1.7.1) (or the [`rainmeter`](rainmeter) folder) and double-click it. In the installer, make sure **both boxes are ticked**:
 
@@ -937,13 +882,13 @@ Download **`Monitors and Widgets 1.7.1.rmskin`** from the [Monitors & Widgets 1.
 
 <img src="previews/rainmeter/setup_install.png" width="400" alt="Rainmeter Skin Installer: 1 MonitorsAndWidgets, 2 AfterburnerData.dll, 3 Load included skins, 4 Install">
 
-**4️⃣ Pick your layout**
+**4. Pick your layout**
 
 Right-click the Rainmeter icon in the taskbar tray → **Manage**, open **MonitorsAndWidgets**, then the folder for your screen (see the tables above). Click the layout file, for example **Second Monitor → 16x9 - Box**, and click **Load**. Each folder can show one layout at a time; unload the ones you don't use.
 
 ![Manage Rainmeter](previews/rainmeter/setup_manage.png)
 
-**5️⃣ Put it on your screen**
+**5. Put it on your screen**
 
 Right-click the skin and click **Menu…** (at the top, under *Custom skin actions*). Don't confuse it with Rainmeter's own **Settings** further down.
 
@@ -957,9 +902,9 @@ In the Menu:
 
 It remembers its size, screen and options after a restart.
 
-> 💡 **Updating from 1.7?** Just install 1.7.1 over it; your settings stay. **From 1.6 or older?** Close Rainmeter and delete `Documents\Rainmeter\Skins\MonitorsAndWidgets` before installing, so the old folder names don't stay in the list.
+> **Updating from 1.7?** Just install 1.7.1 over it; your settings stay. **From 1.6 or older?** Close Rainmeter and delete `Documents\Rainmeter\Skins\MonitorsAndWidgets` before installing, so the old folder names don't stay in the list.
 
-**6️⃣ HYTE and Lian Li screens only**
+**6. HYTE and Lian Li screens only**
 
 - **Lian Li:** in **L-Connect 3**, switch the screen to **secondary screen** mode so Windows uses it as a normal monitor.
 - **HYTE and Corsair Xeneon Edge:** make sure the screen shows up as a monitor in **Windows Settings → System → Display**. Set it to **Landscape** or **Portrait** to match how it's mounted.
@@ -996,6 +941,17 @@ It is now called **Monitors & Widgets**. In **Manage**, unload the **AppleStyleM
 | The Lian Li screen doesn't show up in Windows | Turn on **secondary screen** mode in L-Connect 3. |
 | Old folders (Case Screen Classic, Sidebar 2…) still show in Manage | Close Rainmeter, delete `Documents\Rainmeter\Skins\MonitorsAndWidgets`, and install 1.7.1 again. |
 | I can't show Sidebar and Sidebar 2 together | Rainmeter shows one file per folder at a time. Pick the one you like best. |
+
+---
+
+<a id="questions"></a>
+## Questions and feedback
+
+- **Found a problem?** Open an [issue](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/issues) with a screenshot and your resolution. I reply to every one.
+- **What's next?** The [roadmap](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/discussions/12) shows what I'm working on.
+- **Show us yours.** Share a screenshot or photo of your setup in [Show and tell](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/discussions/10).
+
+Thank you for 100 stars! Every one of them keeps me making these. And thanks to everyone on Reddit who asked for these.
 
 ---
 

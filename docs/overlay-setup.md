@@ -1,8 +1,8 @@
 <a id="get-started"></a>
-# 🧭 Set up the overlays
+# Set up the overlays
 
 
-> ⚡ **Already have MSI Afterburner and RTSS? Quick start**
+> **Already have MSI Afterburner and RTSS? Quick start**
 > 1. Install the **[Inter font](#install-inter)**. For Volt only, also **HWiNFO** with [Shared Memory](#hwinfo-setup-shared-memory) on.
 > 2. Afterburner → Settings → **Monitoring**: tick **Framerate**, **Framerate 1% Low** and **Framerate 0.1% Low** (On-Screen Display off).
 > 3. [Download the pack](../README.md#download) for your resolution and copy the files from one theme folder into `C:\Program Files (x86)\RivaTuner Statistics Server\Plugins\Client\Overlays`.
@@ -10,21 +10,21 @@
 >
 > **Nothing showing in game?** Follow the full setup below, step by step.
 
-**New to this?** Takes about 5 minutes. Follow these in order. 👇
+**New to this?** Takes about 5 minutes. Follow these in order.
 
-### 🟢 First: which version do you want?
+### First: which version do you want?
 
-| Version | 👀 Preview | ⬇️ Download | Needs | Shows |
+| Version | Preview | Download | Needs | Shows |
 |---|---|---|---|---|
 | 🟢 **Essential** (easiest) | [See it](overlays.md#essential) | [Pick your screen](../README.md#download) | MSI Afterburner + RTSS | CPU & GPU usage, temps, power, clocks, RAM, VRAM, VRAM temp, FPS, 1% / 0.1% lows, frametime |
 | ⚡ **Volt** | [See it](overlays.md#volt) | [Pick your screen](../README.md#download) | MSI Afterburner + RTSS + **HWiNFO** | All of that **plus the 12V cable voltage** |
-| 💻 **Laptops** | [See it](overlays.md#laptops) | [Laptop packs](../README.md#laptop-download) | MSI Afterburner + RTSS | Slim bars and a card made for laptop screens |
-| 📺 **TVs** | [See it](overlays.md#tvs) | [TV packs](../README.md#tv-download) | MSI Afterburner + RTSS | Big numbers for the couch |
-| 📱 **Monitors & Widgets** | [See it](monitors-and-widgets-1.7.1.md#rainmeter) | [Its own download](monitors-and-widgets-1.7.1.md#monitor-setup) | MSI Afterburner + **Rainmeter** (no RTSS setup) | Your stats on a **second monitor**, a **case screen** (**HYTE Y70**, **Lian Li** 8.8" / 9.2" / Lancool 207), a **Corsair Xeneon Edge** or your desktop |
+| **Laptops** | [See it](overlays.md#laptops) | [Laptop packs](../README.md#laptop-download) | MSI Afterburner + RTSS | Slim bars and a card made for laptop screens |
+| **TVs** | [See it](overlays.md#tvs) | [TV packs](../README.md#tv-download) | MSI Afterburner + RTSS | Big numbers for the couch |
+| **Monitors & Widgets** | [See it](monitors-and-widgets-1.7.1.md#rainmeter) | [Its own download](monitors-and-widgets-1.7.1.md#monitor-setup) | MSI Afterburner + **Rainmeter** (no RTSS setup) | Your stats on a **second monitor**, a **case screen** (**HYTE Y70**, **Lian Li** 8.8" / 9.2" / Lancool 207), a **Corsair Xeneon Edge** or your desktop |
 
 **Only Volt needs HWiNFO (step 2).** Everyone else skips it. You can always switch from Essential to Volt later.
 
-### 1️⃣ Install the free programs
+### 1. Install the free programs
 
 | Program | Why you need it |
 |---|---|
@@ -35,7 +35,7 @@
 > Already have RTSS on its own? It works, but install Afterburner too, or FPS and the lows stay blank. Don't install a second RTSS on top of the one that comes with Afterburner.
 
 <a id="install-inter"></a>
-### 🔤 Install the Inter font
+### Install the Inter font
 
 | # | What to do |
 |---|---|
@@ -46,7 +46,7 @@
 | 5 | Click **Install for all users**. Some programs only see fonts installed for all users |
 
 <details>
-<summary>📷 Show the pictures</summary>
+<summary>Show the pictures</summary>
 
 <img src="../previews/font/1_download.png" width="520" alt="Inter website: Download button">
 
@@ -59,9 +59,9 @@
 Then **restart RTSS** (close it from the tray and open it again).
 
 <a id="hwinfo-setup-shared-memory"></a>
-### 2️⃣ Turn on HWiNFO Shared Memory ⚡ (Volt only)
+### 2. Turn on HWiNFO Shared Memory (⚡ Volt only)
 
-### 🛑 Using Essential, a laptop or a TV overlay? You don't need HWiNFO. Skip to [step 3](#afterburner-setup).
+### Using Essential, a laptop or a TV overlay? You don't need HWiNFO. Skip to [step 3](#afterburner-setup).
 
 ### ⚡ Volt only: without this, the 12V cable stays blank.
 
@@ -83,7 +83,7 @@ Then **restart RTSS** (close it from the tray and open it again).
 > On the free version, Shared Memory switches itself off after **12 hours**. If 12V goes blank after a long session, tick it again (or restart HWiNFO).
 
 <a id="afterburner-setup"></a>
-### 3️⃣ Set up MSI Afterburner
+### 3. Set up MSI Afterburner
 
 | # | What to do |
 |---|---|
@@ -100,7 +100,7 @@ That's all the overlays need from Afterburner: everything else comes from RTSS i
 Keep Afterburner running in the background.
 
 <a id="rtss-setup"></a>
-### 4️⃣ Set up RTSS (picture guide)
+### 4. Set up RTSS (picture guide)
 
 Open RTSS (the monitor icon in your taskbar tray). The numbers in the pictures match the steps.
 
@@ -139,11 +139,11 @@ Then open the **Plugins** tab:
 
 Close the Overlay editor for now and click **OK** in Setup. You'll open it again in [step 7](#load-it) to load your overlay.
 
-### 5️⃣ Download the pack for your screen
+### 5. Download the pack for your screen
 
 Pick your screen in the **[download tables](../README.md#download)** (laptops: [laptop packs](../README.md#laptop-download), TVs: [TV packs](../README.md#tv-download)). Each pack has every overlay in every theme.
 
-### 6️⃣ Copy the files into the Overlays folder
+### 6. Copy the files into the Overlays folder
 
 Unzip the pack, open the theme folder you want (**Dark**, **White**, **Smoke** or **Float**, or several) and copy **the files inside** straight into RTSS's Overlays folder:
 
@@ -165,7 +165,7 @@ That's where RTSS installs by default. If you installed it somewhere else, open 
 The theme is in the file name: no ending = **Dark**, then `_white`, `_smoke` and `_float`.
 
 <a id="load-it"></a>
-### 7️⃣ Load it and play 🎮
+### 7. Load it and play
 
 Open the Overlay editor the same way as in step 4: **RTSS → Setup → Plugins → select OverlayEditor.dll → Setup**.
 

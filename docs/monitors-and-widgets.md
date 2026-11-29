@@ -1,8 +1,8 @@
-# 🖥️ Monitors & Widgets 2.0 beta
+# Monitors & Widgets 2.0 beta
 
 A dashboard for your desktop, made for Rainmeter: a clock, your photo, GIF or video, what is playing, the volume, your apps, the processor, the graphics card, memory, the frame rate of the game you play, the network and your drives.
 
-<p align="center"><a href="https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/releases/download/monitor-2.0-beta/Monitors.and.Widgets.beta.2.0.387.rmskin"><b>⬇️ Download Monitors and Widgets beta 2.0.387</b></a> · <a href="#install"><b>🧭 Install</b></a> · <a href="#screens"><b>🖥️ Screens</b></a> · <a href="#menu"><b>🎛️ The Menu</b></a> · <a href="#help"><b>🛠️ Help</b></a></p>
+<p align="center"><a href="https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/releases/download/monitor-2.0-beta/Monitors.and.Widgets.beta.2.0.387.rmskin"><b>Download Monitors and Widgets beta 2.0.387</b></a> · <a href="#install"><b>Install</b></a> · <a href="#screens"><b>Screens</b></a> · <a href="#menu"><b>The Menu</b></a> · <a href="#help"><b>Help</b></a></p>
 
 ![Monitors & Widgets 2.0 beta on a 32:9 screen](../previews/mw2/dashboard-32x9.png)
 
@@ -14,14 +14,14 @@ A dashboard for your desktop, made for Rainmeter: a clock, your photo, GIF or vi
 
 **25 November (beta 2.0.372.7):** HWiNFO as a choice next to MSI Afterburner (**Menu → System → Readings → Read from**), any number of screens (**Size and place → Screen** counts them left to right), sharp at every Windows scale, and a faster Menu.
 
-- **🖥️ 55 dashboards and widgets.** 21 new ones for 32:9, 21:9, 16:9 and portrait screens, as a full dashboard or a slim Dock or Band. Every 1.7.1 screen is here too, redone (Beta).
-- **🎨 62 looks in one click**, 51 accent colours, and your own colours.
-- **🖼️ Hand-made Themes** (Beta): seven, each with its own art, fonts and ornaments.
-- **🎛️ A new Menu** in two styles, Console and Classic, plus four more in Beta: Tile wall, Showroom, Ambient and the Wheel. Everything is set by clicking. No files to edit.
-- **📐 One Scale slider** for every dashboard, from 1 to 300 %. Past what fits, the dashboard stops at the screen's edge.
-- **🎬 Photos, GIFs and videos** on the dashboard, and browser videos with the small extension.
-- **✨ Motion** in the Menu, made in Blender.
-- **🤝 Installs beside 1.7.1.** It has its own folder and touches none of 1.7.1's files.
+- **55 dashboards and widgets.** 21 new ones for 32:9, 21:9, 16:9 and portrait screens, as a full dashboard or a slim Dock or Band. Every 1.7.1 screen is here too, redone (Beta).
+- **62 looks in one click**, 51 accent colours, and your own colours.
+- **Hand-made Themes** (Beta): seven, each with its own art, fonts and ornaments.
+- **A new Menu** in two styles, Console and Classic, plus four more in Beta: Tile wall, Showroom, Ambient and the Wheel. Everything is set by clicking. No files to edit.
+- **One Scale slider** for every dashboard, from 1 to 300 %. Past what fits, the dashboard stops at the screen's edge.
+- **Photos, GIFs and videos** on the dashboard, and browser videos with the small extension.
+- **Motion** in the Menu, made in Blender.
+- **Installs beside 1.7.1.** It has its own folder and touches none of 1.7.1's files.
 
 <a id="install"></a>
 ## Install (about 5 minutes)

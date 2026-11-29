@@ -1,13 +1,13 @@
 <a id="rainmeter"></a>
-# 📱 Monitors & Widgets 1.7.1 (Rainmeter + MSI Afterburner)
+# Monitors & Widgets 1.7.1 (Rainmeter + MSI Afterburner)
 
 ### Your stats on a second monitor, a case screen (HYTE, Lian Li), a Corsair Xeneon Edge or your desktop, live while you play.
 
-> 🆕 **[Monitors & Widgets 2.0 beta](monitors-and-widgets.md)** is out and installs beside this one. Everything below is for **1.7.1**, the stable version. [Roadmap](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/discussions/12)
+> **[Monitors & Widgets 2.0 beta](monitors-and-widgets.md)** is out and installs beside this one. Everything below is for **1.7.1**, the stable version. [Roadmap](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/discussions/12)
 
 RTSS overlays only show **inside a game**. Monitors & Widgets is a set of **Rainmeter** skins that sit on the **desktop** of any screen instead, in the same Apple style. It only needs **MSI Afterburner + Rainmeter**: no HWiNFO, and nothing to set up in RTSS (it installs with Afterburner and only passes the FPS along).
 
-<p align="center"><a href="#monitor-setup"><b>⬇️ Download and set up</b></a> · about 5 minutes</p>
+<p align="center"><a href="#monitor-setup"><b>Download and set up</b></a> · about 5 minutes</p>
 
 ![Monitors & Widgets on a second screen](../previews/rainmeter/second-screen.png)
 
@@ -19,7 +19,7 @@ Every layout comes two ways: **Cards** are separate rounded cards with your wall
 
 | Your screen | Resolution | Load this |
 |---|---|---|
-| <a id="mw-second"></a>🖥️ **Second monitor** (1080p, 1440p, 4K) | 16:9 | **Second Monitor → 16x9** |
+| <a id="mw-second"></a>**Second monitor** (1080p, 1440p, 4K) | 16:9 | **Second Monitor → 16x9** |
 | Second monitor, smaller strip (no performance chart) | 16:9 | **Second Monitor → 16x9 Compact** |
 | Monitor turned upright | 1080x1920 | **Second Monitor → Portrait** |
 | Monitor turned upright, top half only | 1080x1920 | **Second Monitor → Portrait Compact** |
@@ -32,7 +32,7 @@ Every layout comes two ways: **Cards** are separate rounded cards with your wall
 | **Lian Li Lancool 207 Digital**, set to portrait | 720x1600 | **Case Screen (upright) → Lian Li Lancool 207 720x1600** |
 | <a id="mw-xeneon"></a>**Corsair Xeneon Edge** (14.5"), sideways | 2560x720 | **Bar Screen (sideways) → Corsair Xeneon Edge 2560x720** |
 | **Corsair Xeneon Edge**, upright | 720x2560 | **Case Screen (upright) → Corsair Xeneon Edge 720x2560** |
-| <a id="mw-desktop"></a>💻 **Desktop widgets** | any | **Desktop Widgets → Horizontal** (Horizontal, Horizontal 2) or **Vertical** (Vertical, Sidebar, Sidebar 2) |
+| <a id="mw-desktop"></a>**Desktop widgets** | any | **Desktop Widgets → Horizontal** (Horizontal, Horizontal 2) or **Vertical** (Vertical, Sidebar, Sidebar 2) |
 
 - Each file ends in **- Cards** or **- Box**, for example **16x9 - Box**.
 - Rainmeter shows **one file per folder** at a time, so loading Sidebar 2 swaps out Sidebar.
@@ -41,7 +41,7 @@ Every layout comes two ways: **Cards** are separate rounded cards with your wall
 - The **Settings** folder is the Menu. You don't load it yourself; it opens when you right-click a skin → **Menu…**
 
 <details>
-<summary><b>👀 See every layout</b> (click to open)</summary>
+<summary><b>See every layout</b> (click to open)</summary>
 
 <table>
 <tr>
@@ -78,11 +78,11 @@ Right-click any Monitors & Widgets skin → **Menu…**. Everything is controlle
 | **Theme: Dark / White / Smoke / Tint / Float** | **Smoke** is tinted glass, like the overlays. **Tint** is the older, more see-through look (it used to be called Clear). Had **Clear** picked? You now get **Tint** |
 | **Corners: Rounded / Square** | Square looks cleaner when a skin sits in the corner of a screen |
 | **Clock: 12-hour / 24-hour** | How the time shows on every clock, e.g. **12:17** or **00:17**. 12-hour is the default |
-| **Date: 21 October / October 21 / 10/21/2026** 🆕 | How the date shows on every layout. Day first is the default |
+| **Date: 21 October / October 21 / 10/21/2026** | How the date shows on every layout. Day first is the default |
 | **Fill a screen: Screen 1 / 2 / 3 / Center** | **Screen 1 / 2 / 3** fills that whole screen: the one for a case screen or a second monitor. **Center** puts it back in the middle of its screen. Not sure which number is which? In **Manage**, the **Display monitor** list shows each screen's number |
-| **Size** | A set size you can drag anywhere, from **1% to 300%** 🆕: drag the **slider**, use **−** / **+** or the mouse wheel for 1% steps, or click the **% number** and type a size. **Reset** goes back to **100%**, the real size it has on the case screen. A layout never grows bigger than its screen |
+| **Size** | A set size you can drag anywhere, from **1% to 300%**: drag the **slider**, use **−** / **+** or the mouse wheel for 1% steps, or click the **% number** and type a size. **Reset** goes back to **100%**, the real size it has on the case screen. A layout never grows bigger than its screen |
 | **FPS chart top: Auto / 60 / 120 / 144 / 165 / 240 / 360 / 480** | The top of the FPS charts. Pick your **FPS cap**, or your **monitor's refresh rate** if you don't cap. **Auto** zooms to your recent FPS |
-| **Memory bars: Off / On** 🆕 | **On** adds "of 32 GB" and a bar under RAM and VRAM, using your PC's real sizes. A bar turns **red** above 90%. **Off** shows plain numbers (the default) |
+| **Memory bars: Off / On** | **On** adds "of 32 GB" and a bar under RAM and VRAM, using your PC's real sizes. A bar turns **red** above 90%. **Off** shows plain numbers (the default) |
 | **GPU: First / Second** | Pick **Second** if your PC has integrated graphics and the GPU numbers look wrong |
 
 ![Options: Memory bars off and on, and the date](../previews/rainmeter/options.png)
@@ -90,9 +90,9 @@ Right-click any Monitors & Widgets skin → **Menu…**. Everything is controlle
 ![Dark, White, Smoke, Tint and Float](../previews/rainmeter/themes.png)
 
 <a id="monitor-setup"></a>
-### ⬇️ Set it up (about 5 minutes)
+### Set it up (about 5 minutes)
 
-**1️⃣ Install the programs**
+**1. Install the programs**
 
 | Program | What it does |
 |---|---|
@@ -101,7 +101,7 @@ Right-click any Monitors & Widgets skin → **Menu…**. Everything is controlle
 
 You **don't** need to install the Inter font for this one: it comes inside the pack.
 
-**2️⃣ Turn on the readings in MSI Afterburner**
+**2. Turn on the readings in MSI Afterburner**
 
 Open Afterburner → **Settings → Monitoring**. Scroll through the list, tick each of these, then press **Apply** and **OK**:
 
@@ -117,7 +117,7 @@ Anything that isn't ticked shows **"–"** on the skin. FPS, the lows and frame 
 
 ![Afterburner monitoring tab](../previews/setup/ab_monitoring.png)
 
-**3️⃣ Install the skin**
+**3. Install the skin**
 
 Download **`Monitors and Widgets 1.7.1.rmskin`** from the [Monitors & Widgets 1.7.1 release](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/releases/tag/monitor-1.7.1) (or the [`rainmeter`](../rainmeter) folder) and double-click it. In the installer, make sure **both boxes are ticked**:
 
@@ -130,13 +130,13 @@ Download **`Monitors and Widgets 1.7.1.rmskin`** from the [Monitors & Widgets 1.
 
 <img src="../previews/rainmeter/setup_install.png" width="400" alt="Rainmeter Skin Installer: 1 MonitorsAndWidgets, 2 AfterburnerData.dll, 3 Load included skins, 4 Install">
 
-**4️⃣ Pick your layout**
+**4. Pick your layout**
 
 Right-click the Rainmeter icon in the taskbar tray → **Manage**, open **MonitorsAndWidgets**, then the folder for your screen (see the tables above). Click the layout file, for example **Second Monitor → 16x9 - Box**, and click **Load**. Each folder can show one layout at a time; unload the ones you don't use.
 
 ![Manage Rainmeter](../previews/rainmeter/setup_manage.png)
 
-**5️⃣ Put it on your screen**
+**5. Put it on your screen**
 
 Right-click the skin and click **Menu…** (at the top, under *Custom skin actions*). Don't confuse it with Rainmeter's own **Settings** further down.
 
@@ -150,9 +150,9 @@ In the Menu:
 
 It remembers its size, screen and options after a restart.
 
-> 💡 **Updating from 1.7?** Just install 1.7.1 over it; your settings stay. **From 1.6 or older?** Close Rainmeter and delete `Documents\Rainmeter\Skins\MonitorsAndWidgets` before installing, so the old folder names don't stay in the list.
+> **Updating from 1.7?** Just install 1.7.1 over it; your settings stay. **From 1.6 or older?** Close Rainmeter and delete `Documents\Rainmeter\Skins\MonitorsAndWidgets` before installing, so the old folder names don't stay in the list.
 
-**6️⃣ HYTE and Lian Li screens only**
+**6. HYTE and Lian Li screens only**
 
 - **Lian Li:** in **L-Connect 3**, switch the screen to **secondary screen** mode so Windows uses it as a normal monitor.
 - **HYTE and Corsair Xeneon Edge:** make sure the screen shows up as a monitor in **Windows Settings → System → Display**. Set it to **Landscape** or **Portrait** to match how it's mounted.

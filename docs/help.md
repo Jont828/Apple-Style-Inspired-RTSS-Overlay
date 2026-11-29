@@ -1,4 +1,4 @@
-# 🛠️ Help
+# Help
 
 <a id="troubleshooting"></a>
 ## Troubleshooting
@@ -40,18 +40,18 @@
 - On the 4K **1.5×** and **2×** versions, some rings and meters move in slightly bigger steps, so the picture fits RTSS's size limit.
 
 <a id="old-names"></a>
-## 🏷️ Switching from older versions
+## Switching from older versions
 
 The old copies don't get replaced automatically. RTSS also keeps showing an old picture until it's fully closed, so **exit RTSS and Afterburner once** after copying in new files.
 
 | You had | Now | What to do |
 |---|---|---|
 | **Clear** theme (`…_clear.ovl`) | **Smoke** (`…_smoke.ovl`) | Delete the old `…_clear` files from the Overlays folder and load the `…_smoke` ones |
-| **Island Bar / Island Bar Time** | The new [💻 laptop designs](overlays.md#laptops) | Delete the `…island_bar…` files and copy in a laptop pack |
+| **Island Bar / Island Bar Time** | The new [laptop designs](overlays.md#laptops) | Delete the `…island_bar…` files and copy in a laptop pack |
 | **Volt Sleek** and the Volt **no 12V** versions (`…no12v…`) | Removed | Delete them. Use **Essential Sleek** instead of Volt Sleek; if your card doesn't report 12V, use **Essential** |
-| Old **TV Pill / TV Side** | The new [📺 TV designs](overlays.md#tvs) | Delete the old `tv_…` files, then copy in the TV pack for your TV |
+| Old **TV Pill / TV Side** | The new [TV designs](overlays.md#tvs) | Delete the old `tv_…` files, then copy in the TV pack for your TV |
 | **MSI Edition** (`msi_…`) or the original overlays (`sleek.ovl`, `performance_overlay.ovl`…) | **🟢 Essential** (`essential_…`) / **⚡ Volt** (`volt_…`) | Copy in the new pack, then delete the old files so they don't show twice in **Layouts → Load** |
-| **Apple Style Monitor** (Rainmeter) | **📱 Monitors & Widgets** | In **Manage**, unload the **AppleStyleMonitor** skins and load the same layout from **MonitorsAndWidgets**. Then delete `Documents\Rainmeter\Skins\AppleStyleMonitor` |
+| **Apple Style Monitor** (Rainmeter) | **Monitors & Widgets** | In **Manage**, unload the **AppleStyleMonitor** skins and load the same layout from **MonitorsAndWidgets**. Then delete `Documents\Rainmeter\Skins\AppleStyleMonitor` |
 
 If you moved an overlay in the Overlay editor, move the new one the same way and save it.
 

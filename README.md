@@ -23,7 +23,7 @@ Hey! 👋  I designed and made Clean, Apple-style performance stats for PC: over
 
 ## 📣 Announcement
 
-- **🆕 Monitors & Widgets 2.0 beta is out:** new dashboards, 62 looks, Themes and a new Menu. [See it and download it](#mw2). It installs beside **1.7.1**, which stays the stable version. **Updated 25 November (beta 2.0.372.7):** HWiNFO as a choice next to MSI Afterburner, any number of screens, sharp at every Windows scale, and a faster Menu. See [What's new](#whats-new).
+- **🆕 Monitors & Widgets 2.0 beta is out:** new dashboards, 62 looks, Themes and a new Menu. [See it and download it](#mw2). It installs beside **1.7.1**, which stays the stable version. **Updated 29 November (beta 2.0.387):** the Menu takes your look's colours, the Cards page shows your dashboard, a see-through tint for the cards and the backdrop, and calmer song titles. See [What's new](#whats-new).
 - **Overlays 2.0 is here:** a new **Smoke** theme replaces Clear, new **TV** and **laptop** designs, VRAM temperature on most Essential overlays, and every overlay polished. See [What's new](#whats-new).
 - **Monitors & Widgets 1.7.1 is out:** a cleaner Menu, real RAM and VRAM sizes, a date option and tidier layouts. See [What's new](#whats-new).
 - **I'll still reply to every issue and problem.** Open an [issue](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/issues) with a screenshot and your resolution.
@@ -32,8 +32,19 @@ Hey! 👋  I designed and made Clean, Apple-style performance stats for PC: over
 <a id="whats-new"></a>
 ## 🆕 What's new
 
+### <img src="previews/brand/monitors-icon.png" width="36" align="absmiddle" alt="Monitors & Widgets icon"> Monitors & Widgets beta 2.0.387 · 29 November 2026
+> [⬇️ Download](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/releases/download/monitor-2.0-beta/Monitors.and.Widgets.beta.2.0.387.rmskin) · [See it and set it up](#mw2). Installing it over an earlier beta keeps your settings.
+
+- **🎛️ The Menu takes your look's colours:** the tabs, switches and chosen options follow the look you pick, everywhere. The Menu's separate colour sets (Menu look) are gone, and the Classic Menu is redrawn, calmer.
+- **🗺️ Cards shows your dashboard** (Classic): the Cards page draws the dashboard you are editing. Click a card to change its settings.
+- **🌫️ A tint on Looks** (Classic): Its own, Solid, Clear, Light, Medium or Strong, for how see-through the cards are. Turn on **Use the tint** and the backdrop gets the same strength, so your wallpaper shows through it too.
+- **🎵 Long song titles:** Still, Once or Always (**Menu → Cards → Now Playing**). Once, the default, slides as a song starts and then stops, so nothing runs at rest.
+- **🖼️ Line-art banners** fill their cards.
+- **🔒 Safer:** a song's title or a web page's name can no longer run as skin code, and the plugins are hardened.
+- **🔧 Fixes:** the Menu is a plain window now (it goes to every screen edge, stays where you put it and never snaps), every card on the Cards map shows its name in full (the Dock's too), and a switch takes a new look's colour at once.
+
 ### <img src="previews/brand/monitors-icon.png" width="36" align="absmiddle" alt="Monitors & Widgets icon"> Monitors & Widgets beta 2.0.372.7 · 25 November 2026
-> [⬇️ Download](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/releases/download/monitor-2.0-beta/Monitors.and.Widgets.beta.2.0.372.7.rmskin) · [See it and set it up](#mw2). Installing it over the first beta keeps your settings.
+> [⬇️ Download](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/releases/download/monitor-2.0-beta/Monitors.and.Widgets.beta.2.0.387.rmskin) · [See it and set it up](#mw2). Installing it over the first beta keeps your settings.
 
 - **🌡️ HWiNFO or MSI Afterburner:** pick where the readings come from in **Menu → System → Readings → Read from**. With HWiNFO, the frame rate comes from HWiNFO itself (its PresentMon), so RTSS isn't needed. HWiNFO support is new: tell me how it works on your PC.
 - **🖥️ Any number of screens:** **Size and place → Screen** is now **−** / **+** and counts your switched-on screens left to right ("1 of 2"), so a second screen on another graphics output is found too.
@@ -734,7 +745,7 @@ Right-click the dashboard → **Menu...** Everything is set by clicking. No file
 | **Style** | Looks, Themes, My colours, Fonts, Banners, Fine-tune |
 | **Size and place** | The dashboard (all 55), the screen, Cards or Box, corners, Fill the screen or Free size, Scale (1 to 300 %), place |
 | **Cards** | What each card shows |
-| **System** | Sensors (read from MSI Afterburner or HWiNFO), the FPS graph's top, your files, the Menu's own look and style, reset |
+| **System** | Sensors (read from MSI Afterburner or HWiNFO), the FPS graph's top, your files, the Menu's style, reset |
 
 <a id="mw2-install"></a>
 ### ⬇️ Set it up (about 5 minutes)
@@ -744,7 +755,7 @@ Right-click the dashboard → **Menu...** Everything is set by clicking. No file
 **Or HWiNFO instead of Afterburner** (new): [HWiNFO64](https://www.hwinfo.com/) running, with **Shared Memory Support** on in its Settings (the same steps as for the Volt overlays: [picture guide](#hwinfo-setup-shared-memory)). Then pick it in **Menu → System → Readings → Read from**. With HWiNFO the frame rate comes from HWiNFO itself (its PresentMon), so RTSS isn't needed. The free HWiNFO turns Shared Memory off after 12 hours: tick it again then.
 
 1. Install Rainmeter, and MSI Afterburner with RTSS (or HWiNFO).
-2. Download **[Monitors.and.Widgets.beta.2.0.372.7.rmskin](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/releases/download/monitor-2.0-beta/Monitors.and.Widgets.beta.2.0.372.7.rmskin)**, double-click it and click **Install**.
+2. Download **[Monitors.and.Widgets.beta.2.0.387.rmskin](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/releases/download/monitor-2.0-beta/Monitors.and.Widgets.beta.2.0.387.rmskin)**, double-click it and click **Install**.
 3. It starts by itself, on your second screen if you have one, with the dashboard for that screen's shape. The Menu opens once on **Size and place**.
 4. To change anything later: right-click the dashboard → **Menu...**
 

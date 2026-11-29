@@ -1,7 +1,19 @@
 # 🆕 What's new
 
+### 📱 Monitors & Widgets beta 2.0.387 · 29 November 2026
+> [⬇️ Download](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/releases/download/monitor-2.0-beta/Monitors.and.Widgets.beta.2.0.387.rmskin) · Installing it over an earlier beta keeps your settings.
+
+- **🎛️ The Menu takes your look's colours:** the tabs, switches and chosen options follow the look you pick, everywhere. The Menu's separate colour sets (Menu look) are gone, and the Classic Menu is redrawn, calmer.
+- **🗺️ Cards shows your dashboard** (Classic): the Cards page draws the dashboard you are editing. Click a card to change its settings.
+- **🌫️ A tint on Looks** (Classic): Its own, Solid, Clear, Light, Medium or Strong, for how see-through the cards are. Turn on **Use the tint** and the backdrop gets the same strength, so your wallpaper shows through it too.
+- **🎵 Long song titles:** Still, Once or Always (**Menu → Cards → Now Playing**). Once, the default, slides as a song starts and then stops, so nothing runs at rest.
+- **🖼️ Line-art banners** fill their cards.
+- **🔒 Safer:** a song's title or a web page's name can no longer run as skin code, and the plugins are hardened.
+- **🔧 Fixes:** the Menu is a plain window now (it goes to every screen edge, stays where you put it and never snaps), every card on the Cards map shows its name in full (the Dock's too), and a switch takes a new look's colour at once.
+
+
 ### 📱 Monitors & Widgets beta 2.0.372.7 · 25 November 2026
-> [⬇️ Download](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/releases/download/monitor-2.0-beta/Monitors.and.Widgets.beta.2.0.372.7.rmskin) · Installing it over the first beta keeps your settings.
+> [⬇️ Download](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/releases/download/monitor-2.0-beta/Monitors.and.Widgets.beta.2.0.387.rmskin) · Installing it over the first beta keeps your settings.
 
 - **🌡️ HWiNFO or MSI Afterburner:** pick where the readings come from in **Menu → System → Readings → Read from**. With HWiNFO, the frame rate comes from HWiNFO itself (its PresentMon), so RTSS isn't needed. HWiNFO support is new: tell me how it works on your PC.
 - **🖥️ Any number of screens:** **Size and place → Screen** is now **−** / **+** and counts your switched-on screens left to right ("1 of 2"), so a second screen on another graphics output is found too.
@@ -11,7 +23,7 @@
 
 
 ### 📱 Monitors & Widgets 2.0 beta · November 2026
-> **Out now, as a beta.** [⬇️ Download](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/releases/download/monitor-2.0-beta/Monitors.and.Widgets.beta.2.0.372.7.rmskin) · [📖 Install and what's in it](docs/monitors-and-widgets.md). It installs beside 1.7.1.
+> **Out now, as a beta.** [⬇️ Download](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/releases/download/monitor-2.0-beta/Monitors.and.Widgets.beta.2.0.387.rmskin) · [📖 Install and what's in it](docs/monitors-and-widgets.md). It installs beside 1.7.1.
 
 - **🖥️ 55 dashboards and widgets**: 21 new ones for 32:9, 21:9, 16:9 and portrait, and every 1.7.1 screen redone (Beta).
 - **🎨 62 looks in one click**, 51 accents, plus your own colours.

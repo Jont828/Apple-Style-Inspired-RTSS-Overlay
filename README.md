@@ -36,7 +36,7 @@ Quick Update: still working of the project and enjoying it very much! updates ar
 - **Tinted cards** (Classic). Solid, Clear, Light, Medium or Strong, on top of any look. Turn on **Use the tint** and the backdrop matches, so your wallpaper shows through.
 - **Bigger line-art banners.** The nine line-art sets drop their frames and fill their cards.
 
-<p align="center"><img src="previews/beta/menu.gif" width="480" alt="2.0 beta: the new Menu and its animations, recorded"><br><sub>The new Menu and its animations.</sub></p>
+<p align="center"><img src="previews/beta/menu.gif" width="480" alt="2.0 beta: the new Menu and its animations, recorded"><br><sub>The new Menu (Console) and its animations.</sub></p>
 
 Older updates are in the [changelog](CHANGELOG.md).
 

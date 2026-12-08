@@ -1,10 +1,5 @@
 <h1 align="center"><img src="previews/brand/huffdee-logo.png" width="640" alt="HuffDee: RTSS overlays and Rainmeter skins"></h1>
 
-> [!WARNING]
-> **Never run commands posted in issues or comments.** I will never ask you to paste anything into PowerShell, Command Prompt or the Run box. Fake "fixes" like `iex (irm ...)` download and run malware on your PC. If you see one, don't run it: report it, and I'll remove it.
->
-> Only download the skins from this repository (the `rainmeter` folder). Any other link posted in a comment is not from me.
-
 <p align="center"><sub><b>HuffDee</b> is how you say HFDE: my real name, reordered until it turned into this nickname.</sub></p>
 
 Hey! I designed and made clean, Apple-style performance stats for PC: overlays for **RivaTuner Statistics Server (RTSS)** that show while you play, and **Monitors & Widgets** for your second screen, case screen or desktop. Free, for screens from 1080p up to 7680×2160, gaming laptops, TVs and case screens.

@@ -35,7 +35,7 @@ Quick Update: still working of the project and enjoying it very much! updates ar
 
 Not out yet: this is what I'm testing right now.
 
-- **A new dashboard: 16:9 Widescreen Notes.** A System card without graphs, Notes under it, your apps in a pill under the clock, and a control panel card: Wi-Fi, Bluetooth, Language, Night light, Do not disturb, Microphone, Show desktop, Task Manager and Settings.
+- **A new dashboard: 16:9 Widescreen Notes.** A System card without graphs, Notes under it, your apps in a pill under the clock, and a control panel card which will be added later on and not this update.: Wi-Fi, Bluetooth, Language, Night light, Do not disturb, Microphone, Show desktop, Task Manager and Settings.
 - **System card shapes** on 16:9 Widescreen and 16:9 Widescreen Notes: Capsules, Rows, Big numbers, Slim pill, Pill, Bars and Steps (**Menu → Cards → System → Shape** and **More shapes**). On 16:9 Widescreen the CPU and GPU graphs stay under the shape.
 - **A word clock.** The time in words instead of digits (**Menu → Cards → Clock → Style → Words**).
 - **Card icons I drew.** Keep Windows' icons, or pick **Line** or **Solid** (**Menu → Style → Fonts → Card icons**).

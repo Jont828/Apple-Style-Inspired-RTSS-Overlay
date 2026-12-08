@@ -31,6 +31,17 @@ Hey! I designed and made clean, Apple-style performance stats for PC: overlays f
 
 Quick Update: still working of the project and enjoying it very much! updates are still coming!
 
+### <img src="previews/brand/monitors-icon.png" width="36" align="absmiddle" alt="Monitors & Widgets icon"> Coming in the next beta · in testing now
+
+Not out yet: this is what I'm testing right now.
+
+- **A new dashboard: 16:9 Widescreen Notes.** A System card without graphs, Notes under it, your apps in a pill under the clock, and a control panel card: Wi-Fi, Bluetooth, Language, Night light, Do not disturb, Microphone, Show desktop, Task Manager and Settings.
+- **System card shapes** on 16:9 Widescreen and 16:9 Widescreen Notes: Capsules, Rows, Big numbers, Slim pill, Pill, Bars and Steps (**Menu → Cards → System → Shape** and **More shapes**). On 16:9 Widescreen the CPU and GPU graphs stay under the shape.
+- **A word clock.** The time in words instead of digits (**Menu → Cards → Clock → Style → Words**).
+- **Card icons I drew.** Keep Windows' icons, or pick **Line** or **Solid** (**Menu → Style → Fonts → Card icons**).
+- **Browser videos full screen.** On the Photo card, click **Full screen** or double-click the video; **Esc** brings it back.
+- **Classic Menu:** Size and place lists the dashboards by screen with one large picture, and **Tint** works with every look.
+
 ### <img src="previews/brand/monitors-icon.png" width="36" align="absmiddle" alt="Monitors & Widgets icon"> Monitors & Widgets beta 2.0.387 · 30 November 2026
 
 [Download](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/releases/download/monitor-2.0-beta/Monitors.and.Widgets.beta.2.0.387.rmskin) · [See it and set it up](#mw2) · Installing it over an earlier beta keeps your settings.

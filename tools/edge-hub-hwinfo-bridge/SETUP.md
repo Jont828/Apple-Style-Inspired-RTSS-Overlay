@@ -1,7 +1,8 @@
 # Setting up the Lian Li connector temperature in HWiNFO64 and RTSS
 
 End-to-end steps to get the **Lian Li Edge Hub Advanced** GPU 12V-2x6 connector temperature into HWiNFO64 and the
-RTSS connector overlays on a fresh Windows machine. See [README.md](README.md) for how the bridge works and its options.
+RTSS connector overlays on a fresh Windows machine. See [README.md](README.md) for how the bridge works and its options,
+and [docs/lian-li-connector-temps.md](../../docs/lian-li-connector-temps.md) for previews of the overlays.
 
 ```mermaid
 flowchart LR
@@ -70,7 +71,7 @@ You should see:
    values. (In HWiNFO64.INI this is `SensorsSM=1`. The free version turns shared memory off after 12 hours; tick it
    again or restart HWiNFO.)
 3. Recommended so it runs in the background like the bridge: **Sensors-only** mode, **Minimize Main Window on
-   Startup**, **Minimize Sensors on Startup**, and **Auto Start**. (This machine uses `SensorsOnly=1`,
+   Startup**, **Minimize Sensors on    Startup**, and **Auto Start**. (In HWiNFO64.INI: `SensorsOnly=1`,
    `MinimalizeMainWnd=1`, `MinimalizeSensors=1`, `MinimalizeSensorsClose=1`, `ShowWelcomeAndProgress=0`.)
 4. Open the **Sensors** window and scroll to the bottom: a sensor group named **Lian Li Edge Hub** should list
    `GPU 1 Connector`, `Hub Ambient`, `GPU 2 Connector`, `Connector Warning Limit` and `Connector Shutdown Limit` with

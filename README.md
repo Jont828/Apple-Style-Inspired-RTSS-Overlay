@@ -494,6 +494,8 @@ Volt reads your graphics card's 12V cable voltage through HWiNFO ([step 2](#hwin
 </tr>
 </table>
 
+<p align="center"><img src="previews/thumbs/volt-sleek-meters-universal-connector.png" alt="Sleek Meters Universal 12V-2x6 Ring"><br><b>Sleek Meters Universal 12V-2x6</b> <sub>(experimental)</sub><br><sub>Have a <b>Lian Li Edge Hub Advanced</b>? Six variants that add your 12V-2x6 connector's temperature. <a href="docs/lian-li-connector-temps.md">See them and how to set them up</a></sub></p>
+
 ---
 
 <a id="laptops"></a>
